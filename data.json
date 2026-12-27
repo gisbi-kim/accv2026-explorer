@@ -1,0 +1,6819 @@
+[
+  {
+    "id": "33",
+    "title": "Counting Contributions, Not Views: Occlusion-Aware Densification for 3D Gaussian Splatting",
+    "authors": [
+      "Marcel Rogge",
+      "René Schuster",
+      "Didier Stricker"
+    ],
+    "session": "3D Reconstruction & Neural Rendering",
+    "code": "O1",
+    "presentation": "O1-1",
+    "date": "2026-12-16",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-1",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "714",
+    "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization",
+    "authors": [
+      "Yuze Du",
+      "Chuchu Chen",
+      "Zijun Sha",
+      "Guoquan Huang"
+    ],
+    "session": "3D Reconstruction & Neural Rendering",
+    "code": "O1",
+    "presentation": "O1-2",
+    "date": "2026-12-16",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-1",
+    "award": "Best Student Paper Honorable Mention",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "752",
+    "title": "SOFA: Selective Opacity Suppression for Floater Removal in Gaussian Surface Reconstruction",
+    "authors": [
+      "Jiho Shin",
+      "Seungkyu Lee"
+    ],
+    "session": "3D Reconstruction & Neural Rendering",
+    "code": "O1",
+    "presentation": "O1-3",
+    "date": "2026-12-16",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-1",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1200",
+    "title": "DGSfM: Depth-Guided Scale-Aware Global Structure-from-Motion",
+    "authors": [
+      "Sithu Aung",
+      "Viktor Kocur",
+      "Yaqing Ding",
+      "Torsten Sattler",
+      "Zuzana Kukelova"
+    ],
+    "session": "3D Reconstruction & Neural Rendering",
+    "code": "O1",
+    "presentation": "O1-4",
+    "date": "2026-12-16",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-1",
+    "award": "Best Paper Award",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "389",
+    "title": "MomentumDiff: Risk-Adaptive Momentum and Tangent-Projected Safety Priors for End-to-End Diffusion Planning",
+    "authors": [
+      "JinMiao Song",
+      "Shu Xu"
+    ],
+    "session": "Autonomous Driving, Sensing & Planning",
+    "code": "O2",
+    "presentation": "O2-1",
+    "date": "2026-12-16",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-2",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "898",
+    "title": "Counterfactual Reward Learning for Autonomous Driving",
+    "authors": [
+      "Eray Çakar",
+      "Shadi Hamdan",
+      "Jiazhi Yang",
+      "Tianyu Li",
+      "Hongyang Li",
+      "Fatma Güney"
+    ],
+    "session": "Autonomous Driving, Sensing & Planning",
+    "code": "O2",
+    "presentation": "O2-2",
+    "date": "2026-12-16",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-2",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1224",
+    "title": "CARE: Camera-Residual Reserves for First Sightings in Adaptive LiDAR Sensing",
+    "authors": [
+      "JIACHEN GONG",
+      "Yun Li",
+      "Ehsan Javanmardi",
+      "Wencan Mao",
+      "Manabu Tsukada"
+    ],
+    "session": "Autonomous Driving, Sensing & Planning",
+    "code": "O2",
+    "presentation": "O2-3",
+    "date": "2026-12-16",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-2",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1338",
+    "title": "CyclingVQA: Do Autonomous Driving VLMs Generalize to Cyclist-Assistive Spatial Perception and Planning?",
+    "authors": [
+      "Krishna Kanth Nakka",
+      "Vedasri Nakka"
+    ],
+    "session": "Autonomous Driving, Sensing & Planning",
+    "code": "O2",
+    "presentation": "O2-4",
+    "date": "2026-12-16",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-2",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "459",
+    "title": "NarrativeFlow: Flow-Based Vision-Language-Action Model Using Robot Velocity Fields",
+    "authors": [
+      "Shota Kobayashi",
+      "Koki Seno",
+      "Daichi Yashima",
+      "Komei Sugiura"
+    ],
+    "session": "Robot Navigation & Embodied AI",
+    "code": "O3",
+    "presentation": "O3-1",
+    "date": "2026-12-16",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-3",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "508",
+    "title": "Lightweight and Resource-Efficient Perception for Robotic Guide Dogs",
+    "authors": [
+      "Jinse Kwon",
+      "Yoojin Lim",
+      "Choonghan Lee",
+      "Yongseung Yu",
+      "Yongin Kwon",
+      "Jemin Lee"
+    ],
+    "session": "Robot Navigation & Embodied AI",
+    "code": "O3",
+    "presentation": "O3-2",
+    "date": "2026-12-16",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-3",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "878",
+    "title": "Direction-Aware Kinematics-Conditioned Graph Hypernetwork for Human Trajectory Prediction",
+    "authors": [
+      "Amirreza M. Shebly",
+      "Mohammad Sarhangzadeh",
+      "Doruk Oner"
+    ],
+    "session": "Robot Navigation & Embodied AI",
+    "code": "O3",
+    "presentation": "O3-3",
+    "date": "2026-12-16",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-3",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1136",
+    "title": "TAPSN: A Multimodal Simulation Dataset for Transferring Autonomous Driving Paradigms to Social Navigation",
+    "authors": [
+      "Mohan Zhou",
+      "Ruicong Zhi",
+      "Xiaoyuan Liang"
+    ],
+    "session": "Robot Navigation & Embodied AI",
+    "code": "O3",
+    "presentation": "O3-4",
+    "date": "2026-12-16",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-3",
+    "poster": "Poster session 1 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "24",
+    "title": "Tamaththul3D: High-Fidelity 3D Saudi Sign Language Avatars from Monocular Video",
+    "authors": [
+      "Eyad Alghamdi",
+      "Sattam Altuuaim",
+      "Obay Ghulam",
+      "Abdulrahman Qutah",
+      "Yousef Basoodan"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-1",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "26",
+    "title": "Risk-Controlled Adaptive Visual Token Compression for Long-Video Multimodal Language Models",
+    "authors": [
+      "Junliang Jiang",
+      "Andy Song",
+      "Haytham M. Fayek"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-2",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "98",
+    "title": "Mixture of Multi-Sequence Feature Difference for Contrast-Enhanced MRI Synthesis",
+    "authors": [
+      "Jonghun Kim",
+      "Junmo Kwon",
+      "Hyunjin Park"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-3",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "113",
+    "title": "A Single-Pass Generative Framework for Intrinsic Dense Visual Explanations",
+    "authors": [
+      "Hongbi Jeong",
+      "An Huang",
+      "Zuobin Xiong",
+      "Junggab Son"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-4",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "116",
+    "title": "Feature-Mesh: Semantic Mesh Reconstruction for Open-Vocabulary 3D Segmentation within One Minute",
+    "authors": [
+      "Zhen Ling",
+      "Runsong Zhu",
+      "Zhixin Duan",
+      "Qingzhou Mao"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-5",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "122",
+    "title": "Bridging Convolutional Priors and Transformer Expressivity: A Unified Framework for Hyperspectral Image Reconstruction",
+    "authors": [
+      "Xian-Hua Han"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-6",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "125",
+    "title": "Towards Initialization-free Calibrated Bundle Adjustment",
+    "authors": [
+      "Amanda Nilsson",
+      "Carl Olsson"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-7",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "154",
+    "title": "MapPano3D: Map-Guided Large-Scale Urban Reconstruction from Panoramic Videos",
+    "authors": [
+      "Yi Zhu",
+      "Kiyoharu Aizawa",
+      "Sebastien Valette",
+      "Satoshi Ikehata"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-8",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "161",
+    "title": "Gravity-Guided Contact Dynamics Estimation from 3D Human Motions",
+    "authors": [
+      "Cuong Le",
+      "Urs Waldmann",
+      "Bastian Wandt",
+      "Mårten Wadenbäck"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-9",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "182",
+    "title": "Label by Looking, Steer by Thinking: Visual Concept Labeling and Intervention",
+    "authors": [
+      "Patrick Ramos",
+      "Yuta Nakashima",
+      "Noa Garcia"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-10",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "190",
+    "title": "PaveSplat: Resolution-Robust Feed-Forward Gaussian Splatting with Residually Corrected Surface-Aligned Covariances",
+    "authors": [
+      "Janghun Kim",
+      "Hyun-Cheol Kim",
+      "Eunbin An",
+      "Myeonghun OH",
+      "Hyon-Gon Choo"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-11",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "215",
+    "title": "SCCM: Spherically Consistent Coarse Matching for ERP Dense Feature Correspondence",
+    "authors": [
+      "Gyeonggwan Lee",
+      "Eunsoo Im",
+      "Seunghwan Hong",
+      "Junghun suh"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-12",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "218",
+    "title": "SoccerNet 2026 Challenges Results",
+    "authors": [
+      "Anthony Cioppa",
+      "Silvio Giancola",
+      "Håkan Ardö",
+      "Mohamad Dalal",
+      "Jan Held",
+      "Jérémie Ochin",
+      "Jiayuan Rao",
+      "Karen Sanchez",
+      "Renaud Vandeghen",
+      "Artur Xarles",
+      "Olivier Barnich",
+      "Albert Clapés",
+      "Mathieu Delvaux",
+      "Sergio Escalera",
+      "Bernard Ghanem",
+      "Cédric Hons",
+      "Antoine Houet",
+      "Sotiris Manitsaris",
+      "Tom Michel",
+      "Pierre Miralles",
+      "Thomas B. Moeslund",
+      "Mikael Nilsson",
+      "Bogdan Stanciulescu",
+      "Marc Van Droogenbroeck",
+      "Yanfeng Wang",
+      "Weidi Xie",
+      "Faisal S. Altwaijry",
+      "Mohamed Atef Abouelhadid",
+      "Semen Budennyy",
+      "Vasiliy Chelpanov",
+      "Puhua Chen",
+      "Yixin Chen",
+      "Lechao Cheng",
+      "Jianling Chu",
+      "Ju-Seong Do",
+      "Oleg Durygin",
+      "Omar Fetouh",
+      "Mirco Fuchs",
+      "Youssef Ghallab",
+      "Falguni Ghosh",
+      "Wonjun Heo",
+      "Hu yufeng",
+      "Weixuan Huang",
+      "Phuong-Linh Huynh-Ha",
+      "Matvey Isupov",
+      "Yangguang Ji",
+      "Siyuan Jiang",
+      "Zhenxiang Jiang",
+      "Wonyong Jo",
+      "Ho-Young Jung",
+      "Seongheon Kang",
+      "MinJae Kim",
+      "Youngseon Kim",
+      "Jakub Komosa",
+      "Artem Konshin",
+      "Trung-Hoang Le",
+      "Jongmin Lee",
+      "Lingling Li",
+      "Litao Li",
+      "Vadim Linkov",
+      "Fang Liu",
+      "Hao-Xuan Ma",
+      "Shun Makino",
+      "Ismail H. Mathkour",
+      "Konstantin Mitin",
+      "Mikhail Moiseev",
+      "Takumi Nagaya",
+      "Yuki Nakamura",
+      "Thanh Khoi Nguyen",
+      "Hoang-Phuc Nguyen",
+      "Trong-Thuan Nguyen",
+      "Christian Orduz",
+      "Kwanyong Park",
+      "Fabian Perez",
+      "Parthsarthi Rawat",
+      "SuHyun Rim",
+      "Hoover Rueda-Chacón",
+      "Atom Scott",
+      "Minori Sugimura",
+      "Yuyang Sun",
+      "Shengeng Tang",
+      "Minh-Triet Tran",
+      "Ikuma Uchida",
+      "Juan David Vanegas Echeverria",
+      "Thanh-Nhan Vo",
+      "Jiangtao Wang",
+      "Yaxiong Wang",
+      "Xiaogang Wang",
+      "Ruifeng Wang",
+      "Rio Watanabe",
+      "Jiali Wen",
+      "Yongliang Wu",
+      "Di Yang",
+      "Xu Yang",
+      "Zhuo Yang",
+      "Xinyu Ye",
+      "Yibo Yu",
+      "Zihan Zhai",
+      "Yu Zhang",
+      "Zhenyu Zhao",
+      "Zhun Zhong",
+      "Yixi Zhou",
+      "Xingyu Zhu",
+      "Wenbo Zhu",
+      "Julian Ziegler"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-13",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "221",
+    "title": "Local Gaussian Conditioning and Trust-Region Guidance for Flow Matching",
+    "authors": [
+      "Bertan Turan",
+      "Vincent Varga",
+      "Julius B. Kirkegaard"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-14",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "244",
+    "title": "ARDOR: Amodal Reachable Disocclusion for Ground-View Active 3D Object Reconstruction",
+    "authors": [
+      "Janghoon Lee",
+      "Minse Ha",
+      "Juyeong Lee",
+      "Gyuri Nam",
+      "Jong Taek Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-15",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "245",
+    "title": "Efficient Scene-Distribution-Aware Second-Order Optimization for 3D Gaussian Splatting",
+    "authors": [
+      "HyunSeung Son",
+      "Young Sun Choi",
+      "Youngsik Yun",
+      "Kibeom Hong",
+      "Youngjung Uh"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-16",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "250",
+    "title": "QCLR: A Plug-in Robustification Module via Quantization for Contrastive Learning in Self-Supervised Skeleton-Based Human Action Recognition",
+    "authors": [
+      "Nanzhu Chen",
+      "Feixiang He",
+      "Yunfeng Diao",
+      "Duygu Sarikaya",
+      "He Wang"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-17",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "265",
+    "title": "AG-JEPA: Anatomy-Guided Joint-Embedding Predictive Architecture for 3D CT Image Classification",
+    "authors": [
+      "Chathura Wimalasiri",
+      "Yuchong Yao",
+      "Nandakishor Desai",
+      "Marimuthu Palaniswami"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-18",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "266",
+    "title": "SkyPoseX: Skyline-Aware Cross-View Visual Place Recognition with Panorama-BEV-3D Fusion",
+    "authors": [
+      "Juyong Jeong",
+      "SungRok Kwon",
+      "Sangyun Lee",
+      "MinCheng Piao",
+      "Jong-Il Park"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-19",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "283",
+    "title": "Beyond Waypoint Regression: Query-Based Cost Learning over Reachable Ego Futures for End-to-End Driving",
+    "authors": [
+      "Ahmed Abouelazm",
+      "Rupert Polley",
+      "Qingyuan Zhang",
+      "Yin Wu",
+      "Philip Schörner",
+      "Carl Esselborn",
+      "J. Marius Zöllner"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-20",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "287",
+    "title": "Foundation-Model-Based Hyperbolic Multi-Scale Representation Learning and Density-Ratio Analysis for Subtype-Specific Nuclei Discovery",
+    "authors": [
+      "Kazumasa Ohara",
+      "Kei Taguchi",
+      "Tatsuya Yokota",
+      "Noriaki Hashimoto",
+      "Ichiro Takeuchi",
+      "Hiroaki Miyoshi",
+      "Ryoichi Koga",
+      "Hidekata Hontani"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-21",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "289",
+    "title": "Self-Distilled Diffusion for Super-Resolution",
+    "authors": [
+      "JoonKyu Park",
+      "Kyoung Mu Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-22",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "295",
+    "title": "MEGS: Monocular Event-based Gaussian Splatting with Depth Supervision",
+    "authors": [
+      "Bowen Chen",
+      "Ruoming Shi",
+      "Juncheng Jiang",
+      "Yuzhi Wang",
+      "ZiFan Ni"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-23",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "297",
+    "title": "DLC: Dynamic Loss Controller for Multi-Objective Image Restoration",
+    "authors": [
+      "Jaewan Ko",
+      "Janghoon Choi"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-24",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "318",
+    "title": "VFI-Gen3D: Volumetric Feature Interaction for 3D CT Pair-Dataset Co-Generation",
+    "authors": [
+      "Hong-Shuo Hsu",
+      "Lu-Yan Wang",
+      "Che-Tsung Lin",
+      "Tzung-Dau Wang",
+      "Shang-Hong Lai"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-25",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "358",
+    "title": "Reading Token Importance from Selective State Propagation for Vision Mamba Pruning",
+    "authors": [
+      "Dahee Lim",
+      "Jihun Park"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-26",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "372",
+    "title": "MonoLaDN: Language-Guided DeNoising for Monocular 3D Object Detection",
+    "authors": [
+      "Kiet Dang Vu",
+      "Cao Le Minh Khoa",
+      "Nguyen Viet Tri Pham",
+      "An Nguyen Gia",
+      "Tam Le Thuc Ho",
+      "Duc Dung Nguyen"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-27",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "385",
+    "title": "DiDA: Video Object Segmentation with Distillation Learning of Deformable Attention",
+    "authors": [
+      "Quang-Trung Truong",
+      "Duc Thanh Nguyen",
+      "Binh-Son Hua",
+      "Sai-Kit Yeung"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-28",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "393",
+    "title": "FDIF: Formula-Driven supervised Learning with Implicit Functions for 3D Medical Image Segmentation",
+    "authors": [
+      "Yukinori Yamamoto",
+      "Kazuya Nishimura",
+      "Tsukasa Fukusato",
+      "Hirokazu Nosato",
+      "Tetsuya Ogata",
+      "Hirokatsu Kataoka"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-29",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "418",
+    "title": "Interference-Gated Continual Learning for Deepfake Detection",
+    "authors": [
+      "Hayoung Park",
+      "Jinhee Park",
+      "Choongsang Cho",
+      "Guisik Kim"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-30",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "450",
+    "title": "A Canary in the Neural Mine: Catching an Image Classifier’s Silent, Confident Failures",
+    "authors": [
+      "Wonseok Shin",
+      "Songkuk Kim"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-31",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "470",
+    "title": "Frequency-Decomposed Avatar Representation for Varying Camera Distances",
+    "authors": [
+      "David Svitov",
+      "Pietro Morerio",
+      "Lourdes Agapito",
+      "Alessio Del Bue"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-32",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "479",
+    "title": "Hier-SLAM++: Neuro-Symbolic Semantic SLAM with a Hierarchically Categorical Gaussian Splatting",
+    "authors": [
+      "Boying Li",
+      "Vuong Chi Hao",
+      "Peter J. Stuckey",
+      "Ian Reid",
+      "Hamid Rezatofighi"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-33",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "483",
+    "title": "PhysGA: Physics-Guided Garment Dynamics for Topology-Aware Gaussian Avatars",
+    "authors": [
+      "Yong Deng",
+      "Baoxing Li",
+      "Xu Zhao"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-34",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "485",
+    "title": "Group-regularized Adaptive Structured Pruning (GASP)",
+    "authors": [
+      "Leandro Palma",
+      "Kyle Poe",
+      "Salma Tarmoun",
+      "Lachlan Ewen MacDonald",
+      "Benjamin David Haeffele",
+      "Rene Vidal"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-35",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "492",
+    "title": "MaRO-GS: Mask-Robust Object-Centric Gaussian Splatting from Inconsistent Multi-view Masks",
+    "authors": [
+      "Eunji Kim",
+      "Gahyeon Kim",
+      "Gianella Cravioto",
+      "Dong-hun Lee",
+      "Chaewon Moon",
+      "Chae-yeong Song",
+      "Sang-hyo Park"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-36",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "557",
+    "title": "MSFP-Track: Multi-Scale Feature Pyramid Fusion with Instance-Adaptive Attention for Real-Time Multi-Object Tracking",
+    "authors": [
+      "Toshpulatov Mukhiddin",
+      "Wookey Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-37",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "566",
+    "title": "Boosting Fine-Grained Visual Counting Using Count-Only Annotations",
+    "authors": [
+      "Yifeng Huang",
+      "Minh Hoai"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-38",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "567",
+    "title": "M2P-AD: Memory-to-Prototype Learning with Boundary-aware Score Refinement for 3D Anomaly Detection",
+    "authors": [
+      "Seyoung Jeong",
+      "Jong Pil Yun",
+      "Sang Jun Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-39",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "597",
+    "title": "SHEAR: Semantic Hierarchical Elimination to Alleviate Retrieval-induced Redundancy in Multimodal RAG",
+    "authors": [
+      "Wonjun Hwang",
+      "Seungil Lee",
+      "Hyun Kim"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-40",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "613",
+    "title": "BoDA: Boundary-Distance-Aware Coreset Selection for Efficient Machine Unlearning",
+    "authors": [
+      "Hyunjune Kim",
+      "Sangyong Lee",
+      "Simon S. Woo"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-41",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "633",
+    "title": "MCC-TTA: Mitigating Class Confusion for Federated Test-Time Adaptation of Vision-Language Models",
+    "authors": [
+      "Yicheng Zhang",
+      "lixin Liu",
+      "Jingyu Wang",
+      "Yun Hao",
+      "Yumei Wang",
+      "Gang Li"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-42",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "675",
+    "title": "FVSSM: Frequency-Aware Visual State Space Model for Image Motion Deblurring",
+    "authors": [
+      "Mingsi Yuan",
+      "Shuailiang Song",
+      "Xiaopeng Hu"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-43",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "676",
+    "title": "SCOPE: Semantic COdec Pre-Editing for Object-Preserving Compression",
+    "authors": [
+      "Silvia Dani",
+      "Leonardo Galteri",
+      "Marco Bertini"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-44",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "682",
+    "title": "Bridging the Prompt Distribution Gap: An Evolving Runtime Harness for Text-to-Image Generators",
+    "authors": [
+      "Jinuk Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-45",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "699",
+    "title": "FFNet: MetaMixer-based Efficient Convolutional Mixer Design",
+    "authors": [
+      "Seokju Yun",
+      "Dongheon Lee",
+      "Youngmin Ro"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-46",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "700",
+    "title": "Learned Suppression for 3D Keypoint Detection with a Graph-Transformer Backbone",
+    "authors": [
+      "Batuhan Arda Bekar",
+      "Can Sarı",
+      "Hüseyin Can Gülkan",
+      "Barış Özcan"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-47",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "705",
+    "title": "Masked Feature Encoding for Large-Scale Whole Slide Image Representation",
+    "authors": [
+      "Haoyu He",
+      "Basile Tessier-Cloutier",
+      "Yang Wang",
+      "Mahdi S. Hosseini"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-48",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "731",
+    "title": "Zero-DIPE: A Zero-Shot Differentiable Image Processing Engine for Low-Light Enhancement",
+    "authors": [
+      "Lele Yu",
+      "Jingkang Yang",
+      "Zimo Zhang",
+      "Yining Liu"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-49",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "744",
+    "title": "Geometry-Guided Density Control for Compact Gaussian Face Reconstruction",
+    "authors": [
+      "Yiwei Liu",
+      "Senjian An",
+      "Ling Li",
+      "Petra Helmholz",
+      "Richard Palmer",
+      "Gareth Baynam"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-50",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "753",
+    "title": "Complex Normality Matters: A Benchmark and Lightweight Detector for Logical and Structural Anomaly Detection",
+    "authors": [
+      "Yuta Nakanishi",
+      "Kazuhiro Kamada",
+      "Akira Minezawa",
+      "Naoki Murakami",
+      "Manabu Hashimoto"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-51",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "759",
+    "title": "Brightening the Blur: Spatial-Frequency Collaborative Restoration for Low-Light Blurry Images",
+    "authors": [
+      "Lu Hu",
+      "Peng Feng",
+      "FengLiang Chen",
+      "Yuhao Gu"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-52",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "760",
+    "title": "Entropy-Programmed Diffusion Models",
+    "authors": [
+      "Yunkai Li",
+      "Bo Tang"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-53",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "761",
+    "title": "TRACE: Time-Adaptive Residual Attention Control with Content–Style decomposition for Training-Free Diffusion Style Transfer",
+    "authors": [
+      "Le Duc Khoan",
+      "Kim Ngoc Tran",
+      "Minh Nhat Le",
+      "Tran Thanh An",
+      "Nguyen Viet Toan",
+      "Lay Khanh An",
+      "Tran Thai Son",
+      "Hoang Pham Minh"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-54",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "780",
+    "title": "Informative Viewpoint Selection for Episodic-Memory Embodied Question Answering using Omnidirectional Images",
+    "authors": [
+      "Kaname Kitamura",
+      "Asako Kanezaki"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-55",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "786",
+    "title": "MFilter: Pair-Conditioned Keypoint Matchability for Lightweight Sparse Matching",
+    "authors": [
+      "Xinpeng Zhu",
+      "Zhixiong Zhang",
+      "Wentao Cheng"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-56",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "787",
+    "title": "Anonymized but Not Anonymous: Multi-Cue Identity Leakage in Privacy-Preserving Action Recognition",
+    "authors": [
+      "Safwan Nabeel",
+      "Farah Alshiha",
+      "Muzammil Behzad"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-57",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "803",
+    "title": "FORUM: Frozen Outputs Reconciled Using Model Agreement for Visual Grounding",
+    "authors": [
+      "Taiyo Sato",
+      "Takamasa Sanda",
+      "Keisuke Maeda",
+      "Takahiro Ogawa",
+      "Miki Haseyama",
+      "Shunya Nagashima"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-58",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "804",
+    "title": "PARS: Unifying Reasoning and Perceptual Reinforcement for Multimodal Segmentation",
+    "authors": [
+      "Hikaru Tanabe",
+      "Yuta Baba",
+      "Keiji Yanai"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-59",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "817",
+    "title": "Self-Generated Learnable Spatial Prompting for Tumor-Aware Abdominal Organ Segmentation",
+    "authors": [
+      "Asad Imam",
+      "Iftikhar Ahmad",
+      "Soon Ki Jung"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-60",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "838",
+    "title": "Kalman Filter-Inspired Visual-Inertial Odometry with Motion Priors",
+    "authors": [
+      "Minje Kim",
+      "Changwoo Kang",
+      "Jeong hwan Jeon",
+      "Kyungdon Joo"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-61",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "857",
+    "title": "DiffPyr: Frequency-Motivated Spectral Diffusion with Multi-Scale Context for Partial Shape Correspondence",
+    "authors": [
+      "Zhaochen Zhang",
+      "Xuguang Zhu",
+      "Yuichiro Hayashi",
+      "Masahiro Oda",
+      "Kensaku Mori"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-62",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "858",
+    "title": "DRIFT: Derailing Denoising Trajectories of Flow-Matching VLAs with Adversarial Patch Attack",
+    "authors": [
+      "Hoseong Tae",
+      "Jong-Seok Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-63",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "869",
+    "title": "Boundary-Guided Vision Mamba with Active Consistency for Robust Crack Segmentation",
+    "authors": [
+      "Weixin Su",
+      "Junqi Luo"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-64",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "896",
+    "title": "CovHiS: Bridging Covariance and Subspace History for Classifier-free guidance",
+    "authors": [
+      "Nazmus Saqib",
+      "Masud An-Nur Islam Fahim",
+      "Gyeongmin Kim",
+      "Joon-Min Gil"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-65",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "904",
+    "title": "Improving Skeleton Representations for Anticipation through Feature-Space Self-Supervised Pre-Training",
+    "authors": [
+      "Raphael Lorenzo-Louis",
+      "Serena Ivaldi",
+      "Bertrand Luvison"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-66",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "907",
+    "title": "Physics-Aware Source Selection for Few-Shot Domain Adaptation in Single-Photon LiDAR Perception",
+    "authors": [
+      "Wenle Dong",
+      "Ziting Wen",
+      "Zili Zhang",
+      "Hongzhou Dong",
+      "Guodong Shi",
+      "Xiaoqiang Ren"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-67",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "915",
+    "title": "Self-Consistency Geometry Injection for Multi-view Consistent Image Generation",
+    "authors": [
+      "Yupeng Xiao",
+      "Yankai Wu",
+      "Jianjie Luo",
+      "Jiajie Lin",
+      "Yi Yu",
+      "Zhenguo Yang"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-68",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "930",
+    "title": "Quantifying Annotation Agreement in Object Detection with Optimal Transport",
+    "authors": [
+      "Kirill Prokhorov",
+      "Alexandr A. Kalinin"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-69",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "935",
+    "title": "RECAL-Bench: A Unified Benchmark for REalistic, Context Aware Listener’s Reaction Generation",
+    "authors": [
+      "Lownish Rai Sookha",
+      "Shreya Ghosh",
+      "Mudasir Ganaie",
+      "Abhinav Dhall"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-70",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "936",
+    "title": "Higher-Order Structural Relation Learning for Semi-Supervised Pathology Image Classification",
+    "authors": [
+      "Gayathri C",
+      "Rony Hait",
+      "Rajeshreddy Datla",
+      "Sobhan Babu"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-71",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "944",
+    "title": "Dressing for the Occasion: Context-Aware Clothing Synthesis",
+    "authors": [
+      "Chiang Tseng",
+      "Wei-Chih Chen",
+      "Yu-Ting Shen",
+      "Bo-Kai Ruan",
+      "Hong-Han Shuai"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-72",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "952",
+    "title": "DETSAC: Transformer Set Prediction for Robust Multi-Model Fitting",
+    "authors": [
+      "Panithi Vanasirikul",
+      "Piyanon Charoenpoonpanich",
+      "Ronnapee Chaichaowarat",
+      "Ekapol Chuangsuwanich"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-73",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "960",
+    "title": "Confident, Stable, and Wrong: Penalizing Depth-Trajectory Agreement for Out-of-Distribution Selective Prediction in Vision Transformers",
+    "authors": [
+      "Minhyeok Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-74",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "966",
+    "title": "Detecting Diffusion-Generated DeepFakes via Fine-Scale Realization Artifacts",
+    "authors": [
+      "Dong-Hyeon Kang",
+      "Ju-Hyeon Nam",
+      "Sang-Chul Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-75",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "970",
+    "title": "MonoMIP: Multi-Height Inverse Perspective Mapping for Monocular 3D Object Detection",
+    "authors": [
+      "Emir Ulurak",
+      "Furkan Kıraç"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-76",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "984",
+    "title": "Adaptive Observation Control for Active Visual Recognition",
+    "authors": [
+      "Dikai Li",
+      "Weijia Wang",
+      "Yuan-Gen Wang"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-77",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "992",
+    "title": "Learning Residual Reliability for 3DGS-based Pose-Agnostic Anomaly Detection",
+    "authors": [
+      "Seo Yun O",
+      "Myung Han Hyun"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-78",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1038",
+    "title": "Borrowed Realism: Ground-Truth Leakage in Token-Curated Autoregressive Video Generation",
+    "authors": [
+      "Nirmal Adhikari",
+      "Dohhoon Kim",
+      "Chingiz Tursunbaev",
+      "Ahyun Kim",
+      "John Heong Lee",
+      "Nirvika Gupta",
+      "Wookey Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-79",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1048",
+    "title": "Spectral Descriptor Conditioning: Efficient and Interpretable All-in-One Image Restoration via Polar Frequency Signatures",
+    "authors": [
+      "Jungwoo Bae",
+      "Gyutae Oh",
+      "Hyunmin Kong",
+      "Jitae Shin"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-80",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1061",
+    "title": "Analytic Feature Adaptation for Point Cloud FSCIL via Closed-Form Alignment",
+    "authors": [
+      "Gakuto Kita",
+      "Yutaro Hirao",
+      "Monica Perusquia-Hernandez",
+      "Hideaki Uchiyama",
+      "Kiyoshi Kiyokawa"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-81",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1065",
+    "title": "Scale-Aware Fusion and Constant False-Alarm-Rate Regularization for Small-Object Detection in Real-Time DETRs",
+    "authors": [
+      "Yoav Shalev",
+      "Bashar Elnashef",
+      "Lior Wolf"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-82",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1072",
+    "title": "BAMspecies: A Benchmark Dataset for Individual Tree Species Classification from Ultra High-Resolution RGB Imagery and LiDAR Point Cloud",
+    "authors": [
+      "Mareike Weishaupt",
+      "Wen Fan",
+      "Youcef Ben Ghorbel",
+      "Daniel Panangian",
+      "Jonas Troles",
+      "Ute Schmid",
+      "Jiaojiao Tian"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-83",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1081",
+    "title": "CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation",
+    "authors": [
+      "Jin Hyun",
+      "Jung Gyu Min",
+      "Gyuhyun Jung",
+      "Youngjoo Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-84",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1086",
+    "title": "HetReg: Structuring Heterogeneous Latent Geometry for Visual World Models",
+    "authors": [
+      "Lingfan Yuan",
+      "Xuezi Li",
+      "Hitoshi Iyatomi",
+      "Jinjia Zhou"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-85",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1087",
+    "title": "Boundary-Aware Hard Negative Learning and KG-Assisted Dynamic Slot Memory for Class-Incremental Learning",
+    "authors": [
+      "Haixuan Wang",
+      "Yiran Chen",
+      "Zongcheng Chu"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-86",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1092",
+    "title": "Surface-Attribute Text Conditioning for RGB-to-HSI Reconstruction",
+    "authors": [
+      "Chan Hur",
+      "Woonggyu Min",
+      "Ho-Youl Jung",
+      "Soo Jun Park",
+      "Myungeun Lim"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-87",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1100",
+    "title": "Frequency-Aware Dynamic Aggregation for Robust RGBT Tracking",
+    "authors": [
+      "Jianming Zhang",
+      "Yonghang Liu",
+      "Jun Long",
+      "Yiting Yang"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-88",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1102",
+    "title": "Robust Local Optimization Done Right",
+    "authors": [
+      "James Pritts",
+      "Kevin Köser"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-89",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1118",
+    "title": "Minimum Visual Evidence for Recovery in Frozen Vision-Language-Action Policies",
+    "authors": [
+      "Ruizhi Zhang",
+      "Zhuofeng Zhao"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-90",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1129",
+    "title": "MedPruneVLM: Anatomy-Aware Hallucination Reduction for Medical Large Vision Language Models",
+    "authors": [
+      "Akhmadjon Tursunov",
+      "Sheraz Babar",
+      "HAYOUNG OH",
+      "Farman Ali"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-91",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1133",
+    "title": "Personalized Quantum Federated Visual Learning via Raced Architecture Search and Ensemble Calibration",
+    "authors": [
+      "Seok Bin Son",
+      "Soohyun Park",
+      "Joongheon Kim",
+      "Wonjun Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-92",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1134",
+    "title": "ReLEAP: Upcycling Vision Datasets through Cross-Task Unification and Semi-Supervised Annotation",
+    "authors": [
+      "Julia Simon",
+      "Daniel Steininger",
+      "Andreas Trondl"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-93",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1152",
+    "title": "PatchPlan: Text-to-Floorplan Generation via Patch-Based Diffusion Transformers",
+    "authors": [
+      "Minjun Zhao",
+      "Wenming Wu",
+      "Tianlei Sheng",
+      "Kang Ding",
+      "Gaofeng Zhang",
+      "Liping Zheng"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-94",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1173",
+    "title": "VERTAG: Visual Examiner Rationales for Trademarks with Atomic Grounding",
+    "authors": [
+      "Sheng-Yuan Yen",
+      "Chia-Yi Chou",
+      "Chi-Tse Peng",
+      "Chian-Yu Ye",
+      "Tsan-Wei Yu",
+      "Chih-Chun Ko",
+      "Yi-Chieh Wu"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-95",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1181",
+    "title": "Confidence-Driven Side-Window Guided Filtering via Scale-Weighted Regularization and Adaptive Fusion",
+    "authors": [
+      "Soyeon Ahn",
+      "Suk-Ho Lee",
+      "Moon Gi Kang"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-96",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1184",
+    "title": "AnchorCache: Quadrature Composition of Cache Errors for Anchor-Schedule Synthesis in Video Rectified-Flow Inference",
+    "authors": [
+      "Tianbi Deng",
+      "Shuhua Xie",
+      "Yiming Su"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-97",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1223",
+    "title": "Optical Character Recognition for Lao: A Benchmark and Zone-Aware Height Pooling",
+    "authors": [
+      "SOULIXAY VILAIPHONE",
+      "Qiuchi Li",
+      "Khonepaseuth SOUNAKHEN"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-98",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1225",
+    "title": "ThermalManhattan: Robust Thermal Compass under Radiometric Flatness in Manhattan World",
+    "authors": [
+      "Hyeonji Shin",
+      "Junpyo Kim",
+      "Pyojin Kim"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-99",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1234",
+    "title": "Calibrated Entity-aware Relation Matching for Multimodal Relation Extraction",
+    "authors": [
+      "Yunhao Li",
+      "Yikang Huang",
+      "Zhuoyu Du",
+      "Bin Huang",
+      "Kunli Zhang"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-100",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1236",
+    "title": "Knowing Where to Look Is Not Enough: Purified Attended Evidence for Large Vision-Language Model Hallucination Mitigation",
+    "authors": [
+      "Yining Wang",
+      "Zining Chen",
+      "Fei Su"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-101",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1237",
+    "title": "Cascaded Diffusion Models for Augmenting Imbalanced Cell Nuclei Classification",
+    "authors": [
+      "Haofeng Li",
+      "Yang Ji",
+      "Guanbin Li"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-102",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1246",
+    "title": "HindsightVLA: Learning Actionable Predictive World Latents for Autonomous Driving",
+    "authors": [
+      "Jiajie Huang",
+      "Ning Li",
+      "jichao jiao",
+      "Ziyi Bao",
+      "Risheng Fan"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-103",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1252",
+    "title": "Same Outputs, Opposite Verdicts: Object-Claim Churn in Compressed Vision–Language Models",
+    "authors": [
+      "Lee GyeomSoo",
+      "Suan Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-104",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1257",
+    "title": "Frequency-Decoupled Spatial-Spectral State Space Modeling for Hyperspectral Image Dehazing",
+    "authors": [
+      "Xin Sun",
+      "Wei Liu"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-105",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1258",
+    "title": "TiTok: Audio-Visual LLM for Multi-Segment Temporal Grounding",
+    "authors": [
+      "Eunji Shin",
+      "Dahyun Choi",
+      "Seungyeon Jo",
+      "Yejin Hong",
+      "Jiyoung Lee"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-106",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1263",
+    "title": "Toward Robust mmWave-Based Through-Wall Human Pose Reconstruction via Signal Attenuation Compensation and Limb Point Refinement",
+    "authors": [
+      "Yoko Nakajima",
+      "Yusuke Oumi",
+      "Dixin Yang",
+      "Shohei Mori",
+      "Mariko Isogawa"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-107",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1284",
+    "title": "Zernike-Prior Lightweight Phase Reconstruction for Efficient Sensorless Wavefront Sensing",
+    "authors": [
+      "Tao Zhang",
+      "Li Zeng",
+      "Jie Tan",
+      "Yuchen Hua",
+      "Yang Shen",
+      "Xin Liu",
+      "Xiaoguang Ren"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-108",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1304",
+    "title": "FreqAlign: Frequency-Aware Physical Alignment and Wavelet Fusion for Video-RF Remote Physiological Measurement",
+    "authors": [
+      "Pengtao Tao",
+      "Yan Chen",
+      "Yang Hu"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-109",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1328",
+    "title": "Less Spectral Data, More Degradations: Rethinking Generalization Problem in CASSI Reconstruction",
+    "authors": [
+      "Xiaodong Wang",
+      "Yifan Si",
+      "Xin Yuan"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-110",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1373",
+    "title": "Enhancing Diabetic Retinopathy Grading via Entropy-driven Knowledge Distillation with Mamba fused Frequency Cross-Attention",
+    "authors": [
+      "Dev Rishi Verma",
+      "Dipankar Das",
+      "Deepak Ranjan Nayak",
+      "TAPAN K GANDHI"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-111",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1404",
+    "title": "Spectral Cohesion Loss: Shaping Embedding Geometry via Differentiable Spectral Relaxation",
+    "authors": [
+      "Ahmed Begga",
+      "Sebastiano Vascon",
+      "Francisco Escolano",
+      "Marcello Pelillo"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-112",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "1417",
+    "title": "DEQ-Stereo: Deep Equilibrium Video Stereo Matching via Adaptive Convergence",
+    "authors": [
+      "Kiljoon Han",
+      "Kyumin Hwang",
+      "Wonhyeok Choi",
+      "Jeonghoon Kim",
+      "Sunghoon Im"
+    ],
+    "session": "Poster session 1",
+    "code": "P1",
+    "presentation": "P1-113",
+    "date": "2026-12-16",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-1"
+  },
+  {
+    "id": "328",
+    "title": "VLM-Aware Meta-Optic Front-End Design for Frozen Vision-Language Models",
+    "authors": [
+      "Chanik Kang",
+      "Raphaël Pestourie",
+      "Haejun Chung"
+    ],
+    "session": "Efficient Models & Vision-System Design",
+    "code": "O4",
+    "presentation": "O4-1",
+    "date": "2026-12-17",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-4",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "396",
+    "title": "CoRSA: Continuous Rank Selection Algorithm for Truncated SVD for Transformer Compression",
+    "authors": [
+      "Cheng-yu Sie",
+      "Che-Rung Lee"
+    ],
+    "session": "Efficient Models & Vision-System Design",
+    "code": "O4",
+    "presentation": "O4-2",
+    "date": "2026-12-17",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-4",
+    "award": "Best Student Paper Award",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "741",
+    "title": "Compressed Structural Tokens: Quantisation-Robust Frame-to-Graph Generation with Small VLMs",
+    "authors": [
+      "Lewis Watson",
+      "carl strathearn",
+      "Yanchao Yu"
+    ],
+    "session": "Efficient Models & Vision-System Design",
+    "code": "O4",
+    "presentation": "O4-3",
+    "date": "2026-12-17",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-4",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1080",
+    "title": "Not All Task Vectors Need Equal Rank: Energy-Proportional Allocation for Model Merging",
+    "authors": [
+      "Hyunjoong Cho",
+      "Jinhyeok Jang"
+    ],
+    "session": "Efficient Models & Vision-System Design",
+    "code": "O4",
+    "presentation": "O4-4",
+    "date": "2026-12-17",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-4",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "320",
+    "title": "Dominating vs. Dominated: Concept-Level Generative Collapse in Diffusion Models",
+    "authors": [
+      "Hayeon Jeong",
+      "Jong-Seok Lee"
+    ],
+    "session": "Generative Models & Text-to-Image",
+    "code": "O5",
+    "presentation": "O5-1",
+    "date": "2026-12-17",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-5",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "750",
+    "title": "Beyond Pairwise Repulsion: Collective Diversity via Determinant Maximization in Diffusion Sampling",
+    "authors": [
+      "Kwanyoung Lee",
+      "SeungJu Cha",
+      "Yebin Ahn",
+      "Sungho Koh",
+      "Dong-Jin Kim"
+    ],
+    "session": "Generative Models & Text-to-Image",
+    "code": "O5",
+    "presentation": "O5-2",
+    "date": "2026-12-17",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-5",
+    "award": "Best Paper Honorable Mention",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1239",
+    "title": "Source-Sensitive Audit-and-Response: Claim-Level Reporting for Text-to-Image Evaluation",
+    "authors": [
+      "Hyejin Kim",
+      "Suan Lee"
+    ],
+    "session": "Generative Models & Text-to-Image",
+    "code": "O5",
+    "presentation": "O5-3",
+    "date": "2026-12-17",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-5",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1377",
+    "title": "Causal Footprint Localization: Model-Internal Attribute Binding for Text-to-Image Diffusion Transformers",
+    "authors": [
+      "Jihun Park",
+      "Heechul Jung"
+    ],
+    "session": "Generative Models & Text-to-Image",
+    "code": "O5",
+    "presentation": "O5-4",
+    "date": "2026-12-17",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-5",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "162",
+    "title": "MACRO: Occlusion-Robust Single-Shot Whole-Body Mesh Recovery via Multi-Anchor Context Refinement",
+    "authors": [
+      "Yiming Chen",
+      "Quanfeng Li",
+      "Hongbin Liu",
+      "Nan Zhang"
+    ],
+    "session": "Human Pose, Avatar & Motion Modeling",
+    "code": "O6",
+    "presentation": "O6-1",
+    "date": "2026-12-17",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-6",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "471",
+    "title": "NBAvatar: Neural Billboards Avatars with Realistic Hand-Face Interaction",
+    "authors": [
+      "David Svitov",
+      "Mahtab Dahaghin",
+      "Pietro Morerio",
+      "Alessio Del Bue"
+    ],
+    "session": "Human Pose, Avatar & Motion Modeling",
+    "code": "O6",
+    "presentation": "O6-2",
+    "date": "2026-12-17",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-6",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "541",
+    "title": "Fine-grained Motion Retrieval via Joint-Angle Motion Images and Token-Patch Late Interaction",
+    "authors": [
+      "Yao Zhang",
+      "Zhuchenyang Liu",
+      "Yalan He",
+      "Thomas Ploetz",
+      "Yu Xiao"
+    ],
+    "session": "Human Pose, Avatar & Motion Modeling",
+    "code": "O6",
+    "presentation": "O6-3",
+    "date": "2026-12-17",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-6",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "713",
+    "title": "Robust Novel View Synthesis of Athletes from Monocular Videos under Low-Resolution and Fast Motion",
+    "authors": [
+      "Hao-Chiang Shao",
+      "Chiang-Yu Lin",
+      "Chia-Wen Lin"
+    ],
+    "session": "Human Pose, Avatar & Motion Modeling",
+    "code": "O6",
+    "presentation": "O6-4",
+    "date": "2026-12-17",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-6",
+    "poster": "Poster session 2 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "9",
+    "title": "TDiR: Transformer based Diffusion for Image Restoration Tasks",
+    "authors": [
+      "Abbas Anwar",
+      "Ibrahim Radwan",
+      "Ali Arshad Nasir",
+      "Mudassir Masood",
+      "Saeed Anwar"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-1",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "14",
+    "title": "Cover the Motion, Not the Look: Motion Coverage Predicts Correspondence Transfer",
+    "authors": [
+      "Spencer Low",
+      "Matthew Gabbitas",
+      "Connor Anderson",
+      "Dane Christensen",
+      "Evelyn Gaskin",
+      "Ryan Farrell"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-2",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "22",
+    "title": "Self-Aware Object Detection via Degradation Manifolds",
+    "authors": [
+      "Stefan Becker",
+      "Simon Weiss",
+      "Wolfgang Hübner",
+      "Michael Arens"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-3",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "36",
+    "title": "Covert Visual Data Exfiltration via Trigger Embeddings in Diffusion Models",
+    "authors": [
+      "Cheng-Yu Yeo",
+      "Yi-Lun Wu",
+      "Ling Lo",
+      "Hong-Han Shuai"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-4",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "64",
+    "title": "GeoBlur: Epipolar Geometry Estimation from a Single Motion-Blurred Image",
+    "authors": [
+      "Bao-Long Tran",
+      "Cuong Le",
+      "Fredrik Viksten",
+      "Per-Erik Forssen"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-5",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "81",
+    "title": "BiCAA-Net: Bidirectional Cross-Agent Attention Network for Semantic Segmentation",
+    "authors": [
+      "Wuhan Yan",
+      "Jianhao Liu",
+      "Zhenglang Jiang",
+      "Xianfang wang",
+      "Yibo Wang",
+      "Sun Tianyi",
+      "Jingjing Wang",
+      "Zhao li"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-6",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "121",
+    "title": "ScreenLocNet: Display Screen Localization from Gaze Directions",
+    "authors": [
+      "Yifeng Huang",
+      "Huy Anh Nguyen",
+      "Prasanth Chandran",
+      "Sidney K. DMello",
+      "N. Sanjay Rebello",
+      "Lester Loschky",
+      "Minh Hoai"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-7",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "137",
+    "title": "Synthesizing Expressive Human-Object Interactions via Test-time Latent Adaptation",
+    "authors": [
+      "Zijing Wu",
+      "Yiping Li",
+      "ZhiPeng Yu",
+      "Yuzhou Zheng",
+      "Ziyazhuo Wang",
+      "Binghui Zuo",
+      "Yangang Wang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-8",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "157",
+    "title": "RGBD-to-3D Object Mesh Refinement via Depth Matching and Symmetry Propagation",
+    "authors": [
+      "Ahyun Seo",
+      "Minsu Cho"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-9",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "158",
+    "title": "Uncertainty Reduction via Boundary-Aware Noise Augmentation in Action Segmentation",
+    "authors": [
+      "Chi-Hun Sung",
+      "Hyemin Ahn"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-10",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "164",
+    "title": "What Makes Synthetic Hard Negatives Work in Vision-Language Pretraining?",
+    "authors": [
+      "Nikolaos Giakoumoglou",
+      "Paschalis Giakoumoglou",
+      "Andreas Floros",
+      "Kleanthis Marios Papadopoulos",
+      "Tania Stathaki"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-11",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "169",
+    "title": "Uncertainty-Guided Structural Routing and Consensus-Aware Re-Ranking for Open-Vocabulary Camouflaged Object Segmentation",
+    "authors": [
+      "Jisang Lee",
+      "SeoYeon Oh",
+      "Cheoneum Park",
+      "Haneol Jang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-12",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "175",
+    "title": "Reflect for Free: Symmetry for Training-Free Point Cloud 3D Anomaly Detection",
+    "authors": [
+      "Jun-Ting Wu",
+      "Yuan-Chiun Lo",
+      "Chao-Yu Chen",
+      "Kuan-Hung Chen",
+      "Ming-Ching Chang",
+      "Jhih-Ciang Wu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-13",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "181",
+    "title": "Equine-Inspired Vision System: Partially Self-supervised 360° Stereo Panoramic Depth Estimation",
+    "authors": [
+      "Han Yu",
+      "Jianfeng Li",
+      "Shigang Li"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-14",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "184",
+    "title": "DeCo: Decoupled Multi-Modal Conditioning for Controllable Low-Light Image Enhancement",
+    "authors": [
+      "Youngjin Oh",
+      "Junhyeong Kwon",
+      "Junyoung Park",
+      "Nam Ik Cho"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-15",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "209",
+    "title": "GeoWorld: Geometry-Aware World Model for Robotic Manipulation",
+    "authors": [
+      "Jia-Hua Lee",
+      "Bo-Yi Mao",
+      "YA YU CHIEN",
+      "Chun-Yi Lee"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-16",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "216",
+    "title": "On-Device Diffusion Sampling Acceleration with Efficient Brownian Motion Generation",
+    "authors": [
+      "Yuchen Yang",
+      "Guoxiang Liu",
+      "Yunsheng Li",
+      "Qilong Wu",
+      "Cheng Zhiyang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-17",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "240",
+    "title": "GLoVe: A Global-Local Visual Verification Framework for Hallucination Detection in Medical VLMs",
+    "authors": [
+      "Nan Zhou",
+      "Ke Zou",
+      "Linchao He",
+      "Yi Zhang",
+      "Hu Chen",
+      "Huazhu Fu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-18",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "242",
+    "title": "Distance Consistency Regularization towards Diffeomorphic Image Registration",
+    "authors": [
+      "Zhicheng Wang",
+      "Hongkang Song",
+      "Liang Xu",
+      "Xin Jin",
+      "Wenjun Zeng",
+      "Chen Xu",
+      "Yu Xin",
+      "Bo Yang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-19",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "247",
+    "title": "MeshRefiner: High Resolution Multi-view Normal Maps Enhancement based on Stable Video Diffusion",
+    "authors": [
+      "Jialiang Liu",
+      "Ye Tao",
+      "Yahao Shi",
+      "Dongqing Zou",
+      "Bin Zhou"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-20",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "257",
+    "title": "Quad-tree Packing: CTU-Aligned V-PCC Atlas Generation Scheme for Efficient 3D Gaussian Splatting Reconstruction",
+    "authors": [
+      "Hyemin Shin",
+      "YONG-HWAN KIM"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-21",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "274",
+    "title": "Discovering Subtype-Specific Cell Nuclei in Malignant Lymphoma via Conformal Prediction",
+    "authors": [
+      "Wataru Kanegae",
+      "Tatsuya Yokota",
+      "Noriaki Hashimoto",
+      "Ichiro Takeuchi",
+      "Hiroaki Miyoshi",
+      "Yuki Noto",
+      "Ryoichi Koga",
+      "Hidekata Hontani"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-22",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "300",
+    "title": "Spatial Head-guided Contrastive Decoding for Hallucination Mitigation in Large Vision-Language Models",
+    "authors": [
+      "Wanyu Huang",
+      "Tai-Ming Huang",
+      "Kailung Hua",
+      "Jun-Cheng Chen"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-23",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "301",
+    "title": "From Dataset Spectral Geometry to Network Weights: A Geometry-Aware Initialization for Sigmoidal MLPs in Image Classification",
+    "authors": [
+      "Yi-Shan Chu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-24",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "312",
+    "title": "ICGS: Illumination Cue-Driven Densification for 3D Gaussian Splatting",
+    "authors": [
+      "Dongbeen Kim",
+      "Moonsoo Jeong",
+      "Sungkil Lee"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-25",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "314",
+    "title": "Decoupled Supervised Contrastive Learning for Federated Learning",
+    "authors": [
+      "Hyungbin Kim",
+      "Incheol Baek",
+      "Yon Dohn Chung"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-26",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "319",
+    "title": "Industrial Synthetic Segment Pre-training",
+    "authors": [
+      "Shinichi Mae",
+      "Hirokatsu Kataoka",
+      "Ryousuke Yamada",
+      "Yoshihiro Fukuhara",
+      "Risa Shinoda",
+      "Christian Rupprecht"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-27",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "323",
+    "title": "SLIM: Semantic-based Low-bitrate Image Compression for Machines",
+    "authors": [
+      "Hyeonjin Lee",
+      "Jun-Hyuk Kim",
+      "Jong-Seok Lee"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-28",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "331",
+    "title": "DiffMatch: Differential Transformer–Mamba Networks for Dense Image Matching",
+    "authors": [
+      "Yusen Ai",
+      "Shen gang",
+      "Lv Xuefei",
+      "Chenglong Wu",
+      "Yuru Pei"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-29",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "335",
+    "title": "DiffGround: Semantic Difference-Guided Zero-Shot Video Question Grounding",
+    "authors": [
+      "Cheng-Han Lee",
+      "Amir Salimi",
+      "Hsiang-Wei Huang",
+      "Che-Chun Su",
+      "Min Sun",
+      "Cheng-Hao Kuo"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-30",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "352",
+    "title": "Self-Calibrated Consistency: 3D-Aware Synthesis from Pretrained 2D Generators without 3D Data",
+    "authors": [
+      "Jaeyeon Kim",
+      "Ka Chun SHUM",
+      "Binh-Son Hua",
+      "Duc Thanh Nguyen",
+      "Yaxin Shi",
+      "Ivor Tsang",
+      "Sai-Kit Yeung"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-31",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "373",
+    "title": "SECG: A Dataset and Benchmark for Seamless Egocentric Continuous Gesture Recognition",
+    "authors": [
+      "Chia-Chen Chiang",
+      "HSUAN CHUNG",
+      "Kevin Tandian",
+      "CHIA-YEN LIN",
+      "Charlene Shawn",
+      "Tang Chen Chang",
+      "Edwin Arkel Rios",
+      "Chih-Tsun Huang",
+      "Tse-Yu Pan",
+      "Min-Chun Hu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-32",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "379",
+    "title": "Feature Space Analysis by Guided Diffusion Model",
+    "authors": [
+      "Kimiaki Shirahama",
+      "Kaduki Yamashita",
+      "Miki Yanobu",
+      "Miho Ohsaki"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-33",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "387",
+    "title": "Nexus: Structured Synergy for Efficient Text-to-Image Generation using Rectified Flow Model",
+    "authors": [
+      "Yizhao Wang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-34",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "390",
+    "title": "BAMC: Barker-Aligned Monte Carlo for Preference-Guided Search",
+    "authors": [
+      "Sungwon Kim"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-35",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "394",
+    "title": "PoseFormerV2++: Dynamic Spectral Attention and Graph-Enhanced Spatial Modeling for 3D Human Pose Estimation",
+    "authors": [
+      "Jiajie Wen",
+      "Mingjia Zhang",
+      "Le Zhang",
+      "zijian kong",
+      "Li Haifeng",
+      "Xuejun Yue"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-36",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "410",
+    "title": "K-STR-Bench: A Challenge-Aware Benchmark Suite for Korean Scene Text Recognition",
+    "authors": [
+      "MyoungHun Han",
+      "Jin-Hyuk Hong"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-37",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "421",
+    "title": "Generating Crease Data: from 3D Model to Origami Art",
+    "authors": [
+      "Binh Minh Truong",
+      "Nguyen Bao Tran",
+      "Duc Dung Nguyen"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-38",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "428",
+    "title": "MatSense: A Multimodal Dataset and Benchmark for Material Classification",
+    "authors": [
+      "Suman",
+      "Biswajit Bera",
+      "Sudhakar Kumawat",
+      "Manisha Verma",
+      "Hajime Nagahara"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-39",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "444",
+    "title": "Reading Between the Layers: Residual Stream Norm Trajectories as a Training-Free, Complementary OOD Signal for Vision Transformers",
+    "authors": [
+      "Minhyeok Lee"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-40",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "452",
+    "title": "SAGA: Stable Acceleration Guidance for Autoregressive Video Generation",
+    "authors": [
+      "Thanh-Nhan Vo",
+      "Trong-Thuan Nguyen",
+      "Trung-Hoang Le",
+      "Tam V. Nguyen",
+      "Minh-Triet Tran"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-41",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "460",
+    "title": "Biomarker-Aware Mixture-of-Experts for Device-Invariant Personalized Skin Diagnosis",
+    "authors": [
+      "Seo-Yeon Choi",
+      "Kyungsu Lee"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-42",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "461",
+    "title": "Weave Mamba Fusion: Global Cross-Scale Interaction for Lightweight Face Detection",
+    "authors": [
+      "Dohun Kim",
+      "Jinmyung Jung"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-43",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "464",
+    "title": "Back from the Past: Using Past Model States to Remove Watermarks in Federated Learning",
+    "authors": [
+      "Yana Sakhnovych",
+      "Rudolf Mayer"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-44",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "469",
+    "title": "MicroFaceViM: Efficient Face Recognition via Partial State-Space Duality",
+    "authors": [
+      "Novendra Setyawan",
+      "Mas Nurul Achmadiah",
+      "Mao-Hsiu HSU",
+      "Chi-Chia Sun",
+      "Jun-Wei Hsieh"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-45",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "473",
+    "title": "UGround: Efficient Ground Filtering of Airborne LiDAR via 2.5D Raster Segmentation",
+    "authors": [
+      "Bertram David Matabang",
+      "Rowel Atienza"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-46",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "518",
+    "title": "DragVAR: Cache-Consistent Cross-Scale Propagation for Drag Editing in Visual Autoregressive Generators",
+    "authors": [
+      "Sin-Bum Kang",
+      "Ju-Hyeon Nam",
+      "Sang-Chul Lee"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-47",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "537",
+    "title": "YCB-Ev SD: Synthetic Event-Camera Dataset for 6D Object Pose Estimation",
+    "authors": [
+      "Pavel Rojtberg",
+      "Paul Julius Kühn"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-48",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "551",
+    "title": "VDRShadow: Visual Detail Reconstruction with Parameter-Efficient Feature Adaptation for Shadow Detection",
+    "authors": [
+      "Masakazu Ohkoba",
+      "JunFeng Xue",
+      "Marin Wada",
+      "Miho Adachi",
+      "Ryusuke Miyamoto"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-49",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "564",
+    "title": "SFCell: Spatial-Frequency Driven Mamba for High-Performance Unstained Cell Classification",
+    "authors": [
+      "Xinyun Wang",
+      "Boyao Wan",
+      "Kewei Zong",
+      "Lei Kang",
+      "Xu Ding",
+      "Jing Yang",
+      "Yan Chen",
+      "Jiarui Han",
+      "Haofeng Li",
+      "Lian Zhang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-50",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "586",
+    "title": "Dynamics-Inspired Diffusion for Foreground-Preserving Document Background Editing",
+    "authors": [
+      "Taewon Kang",
+      "Yu Shen",
+      "Ming Lin"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-51",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "588",
+    "title": "CrossDD: Cross-Reference Disparity Estimation and Defocus Deblurring Using Dual-Pixel Sensor",
+    "authors": [
+      "Zhuofeng Wu",
+      "Yusuke Monno",
+      "Masatoshi Okutomi"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-52",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "590",
+    "title": "CASE: Concept-Aware Segmentation from Positive and Negative Visual Exemplars",
+    "authors": [
+      "Yi-Jen Tsai",
+      "Yen-Yu Lin",
+      "Chien-Yao Wang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-53",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "617",
+    "title": "Region-Aware Consistency Regularization with Weight Scheduling for Calibrated Medical Image Segmentation",
+    "authors": [
+      "Kun Cheng",
+      "Yukun Zhang",
+      "Tonggang Zhao",
+      "William Henry Nailon",
+      "Yifan Liu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-54",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "621",
+    "title": "Query-Driven Contrastive Decoding for Hallucination Mitigation in LVLMs",
+    "authors": [
+      "Shunya Shimomura",
+      "Kazuhiro Hotta"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-55",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "627",
+    "title": "Guiding Visual Evidence with Saliency Maps for Video Emotion Recognition",
+    "authors": [
+      "Sumin Lee",
+      "ChaeEun Woo",
+      "Byung Hyung Kim"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-56",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "630",
+    "title": "ProX-MAD: Aggregating Spatial Context into Representative Proxies for Few-shot Medical Anomaly Detection",
+    "authors": [
+      "Seunghyun Oh",
+      "Seongsu Lee",
+      "SeunghyeChae",
+      "Youngmin Ro"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-57",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "635",
+    "title": "FedStabilize: Tackling Non-IID and Noisy Labels in Federated Learning via Prototype-Based Global Alignment",
+    "authors": [
+      "Oussama Choubane",
+      "Fantin Girard",
+      "Vincent Despiegel",
+      "Ngoc-Son Vu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-58",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "646",
+    "title": "MotionID: Motion-Aware Identity Anchoring for Identity-Preserving Video Generation",
+    "authors": [
+      "Yiming Zhong",
+      "Haoming Shen",
+      "Jianjie Luo",
+      "Jiajie Lin",
+      "Yi Yu",
+      "Zhenguo Yang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-59",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "655",
+    "title": "Motion-Aware Temporal Alignment for Event-Based Deblurring",
+    "authors": [
+      "Jin-Seon Oh",
+      "Tae Hyun Kim"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-60",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "657",
+    "title": "Optical Music Recognition for Handwritten Kateishiki-fu Scores Using Symbol Detection and Melody Completion",
+    "authors": [
+      "Emika Kurita",
+      "Wataru Ikeda",
+      "Shuhei Yamada",
+      "Haruyoshi Suzuki",
+      "Maki Sugimoto",
+      "Mariko Isogawa"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-61",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "664",
+    "title": "MELinA: Multi-Task Embedding Learning for Dual-View Mammogram Assessment",
+    "authors": [
+      "Phollawat Janesiripanich",
+      "Patawee Prakrankamanant",
+      "Ekapol Chuangsuwanich"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-62",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "707",
+    "title": "Camera-Aware Scene Tokens for Pose Refinement",
+    "authors": [
+      "Kent Selwyn The",
+      "Hang-Hsi Chen",
+      "Koichi Ito",
+      "Hwann-Tzong Chen",
+      "Takafumi Aoki"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-63",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "710",
+    "title": "Does Peer Observation Help? Vision-Sharing Collaboration for Vision-Language Navigation",
+    "authors": [
+      "Qunchao Jin",
+      "Yiliao Song",
+      "Qi Wu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-64",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "737",
+    "title": "Reflection-Robust 6DoF Object Tracking with Light Fields",
+    "authors": [
+      "Nikolai Goncharov",
+      "Donald G. Dansereau"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-65",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "740",
+    "title": "Confidence Is Not Evidence: TAESAN for Evidence-Aware Selective Prediction in Chest X-Rays",
+    "authors": [
+      "Jiwon Park",
+      "HAYOUNG OH"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-66",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "747",
+    "title": "SplatLR: Towards Scene-Conditioned Learning-Rate Scheduling for 3D Gaussian Splatting",
+    "authors": [
+      "Ahmed Haroon",
+      "Mohsen Ali",
+      "Rehan Hafiz",
+      "Hyon-Gon Choo",
+      "Yongju Cho"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-67",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "755",
+    "title": "Relation-Transition-Aware Transformer for Video Scene Graph Generation",
+    "authors": [
+      "Jaeyeon Heo",
+      "Geuntaek Lim",
+      "Yukyung Choi"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-68",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "767",
+    "title": "TopoDiSE: Topology-Preserving Representations for Corneal IVCM Diagnosis",
+    "authors": [
+      "Xueyao Wan",
+      "Hang Yu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-69",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "784",
+    "title": "ATARIBench: Assess Temporal Abstract Perception and Reasoning of Symbolic Interaction with LLMs",
+    "authors": [
+      "Karam Tomotaki-Dawoud",
+      "Alexander Ehrenhöfer",
+      "Katerina Katsarou",
+      "Sebastian Bosse"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-70",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "788",
+    "title": "TCA: Template-Conditioned Aggregation for Accurate Few-Shot Object Recognition",
+    "authors": [
+      "Lingtao Zhan",
+      "YanHui",
+      "Jiale Zhu",
+      "Xi Chen",
+      "Jie Zhan",
+      "Yixuan Zhu",
+      "Teng ZHANG",
+      "Yeliang Wang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-71",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "789",
+    "title": "GLIDE: Guided LiDAR Intensity Adjustment for Detection Evaluation",
+    "authors": [
+      "Akinobu Ikeda",
+      "Chikao Tsuchiya"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-72",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "798",
+    "title": "Temporal Residual Bottleneck for Robust Asynchronous Collaborative Perception",
+    "authors": [
+      "Melih Yazgan",
+      "Ahmed Abouelazm",
+      "J. Marius Zöllner"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-73",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "799",
+    "title": "VFM-3DAD: Language-Free Zero-shot 3D Anomaly Detection via Visual Foundation Models",
+    "authors": [
+      "Ryusei Mikami",
+      "Koshi Watanabe",
+      "Keisuke Maeda",
+      "Takahiro Ogawa",
+      "Miki Haseyama"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-74",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "811",
+    "title": "STAMPose: Spatial-Temporal Attention-Mamba for Efficient 3D Human Pose Estimation",
+    "authors": [
+      "Hyun-il Kim",
+      "Seungbo Park"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-75",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "825",
+    "title": "Point-MF: Stabilizing One-Step Mean Flows for Single-Image Point Cloud Reconstruction",
+    "authors": [
+      "Yuta Baba",
+      "Keiji Yanai"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-76",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "832",
+    "title": "Negative-Guided Subject Fidelity Optimization for Zero-Shot Subject-Driven Generation",
+    "authors": [
+      "Chaehun Shin",
+      "Jooyoung Choi",
+      "Johan Barthelemy",
+      "Jungbeom Lee",
+      "Sungroh Yoon"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-77",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "834",
+    "title": "BindTrack: Binding Cross-Modal Trajectories for Robust 3D Multi-Object Tracking",
+    "authors": [
+      "Weidong Wu",
+      "Wang Wenhao",
+      "Dongchen Zhu",
+      "Li Bo",
+      "Lei Wang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-78",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "837",
+    "title": "LFIR2ThermoBody: 3D Human Model with Surface Thermal Distribution from Low-Resolution Far-Infrared Image Sequences",
+    "authors": [
+      "Taiyo Tamaki",
+      "Motoharu Sonogashira",
+      "Kazuya Kitano",
+      "Yuki Fujimura",
+      "Yasuhiro Mukaigawa",
+      "Yasutomo Kawanishi"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-79",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "840",
+    "title": "SoccerNet-FoulRet: Retrieving Semantically Similar Soccer Foul Videos",
+    "authors": [
+      "Jacobus Arthur",
+      "Ahmad Sait",
+      "Batool Hani",
+      "Merey Ramazanova",
+      "Jan Held",
+      "Marc Van Droogenbroeck",
+      "Bernard Ghanem",
+      "Anthony Cioppa",
+      "Silvio Giancola"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-80",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "870",
+    "title": "GHARP: Real-time Gaussian Head Animation from Large-scale Reconstruction Prior",
+    "authors": [
+      "Ali Benlalah",
+      "Mohammad Mahdi Johari",
+      "Patricia Vitoria",
+      "Armin Kappeler",
+      "Artem Sevastopolsky",
+      "Alexander Jung",
+      "Gabriele Fanelli",
+      "Kevin S Mader",
+      "Manuel Breitenstein",
+      "Claudia Plüss",
+      "Jan Rüegg",
+      "Simon Biland",
+      "Thomas Etterlin",
+      "Dmitry Kostiaev",
+      "Mathias Deschler",
+      "Brian Amberg",
+      "Sebastian Martin"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-81",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "873",
+    "title": "UBMNet: Uncertainty-driven Bidirectional Mamba Network for Infrared Small Target Detection",
+    "authors": [
+      "yan li",
+      "Luyang Tian",
+      "Qing Zhang",
+      "Xiaowei Chen",
+      "Qiao Ye"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-82",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "895",
+    "title": "Training-free Logical Anomaly Detection via VLM-based Automated Prompting and Patch-Text Alignment",
+    "authors": [
+      "Taeheon Jin",
+      "Dongwoo Kim",
+      "Jaehoon Lim",
+      "ChanMin An",
+      "MINJAE KWEUN",
+      "Jaeyo Chang",
+      "Jongpil Jeong"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-83",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "954",
+    "title": "PoE-Fuse: Precision-Weighted Expert Fusion for Bi-Temporal Change Understanding",
+    "authors": [
+      "Haruki Watase",
+      "Shunya Nagashima",
+      "Nishimura Takayuki"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-84",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "959",
+    "title": "Structured Fusion Extensions to Improve the Multi-Modal Cross-Fusion Transformer for Object Detection",
+    "authors": [
+      "Wael Bouchaala",
+      "Hichem Frigui"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-85",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "996",
+    "title": "Atlas-Guided Reasoning for Fine-Grained Visual Recognition",
+    "authors": [
+      "Daisuke Kobayashi"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-86",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1031",
+    "title": "Mask-Aware Assignment and Semantic-Spatial Decoupling for Real-Time Instance Segmentation",
+    "authors": [
+      "KIM JIN WOONG",
+      "Muhammad Ali Iqbal",
+      "Junho Ahn",
+      "SOO KYUN KIM"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-87",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1034",
+    "title": "HybridHOT: Learning Human-Centric Priors for Fine-Grained Human-Object Contact Segmentation",
+    "authors": [
+      "Qihui Chen",
+      "Junwen Chen",
+      "Keiji Yanai"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-88",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1039",
+    "title": "Drift-adaptive Representation Preservation for Domain-Incremental Learning",
+    "authors": [
+      "Hyunmin Kong",
+      "Gyutae Oh",
+      "Jitae Shin"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-89",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1046",
+    "title": "Motion That Survives the Dark: Illumination-Robust Riesz-Phase Motion for Frozen Foundation-Model Video Recognition",
+    "authors": [
+      "Dohhoon Kim",
+      "Nirmal Adhikari",
+      "Chingiz Tursunbaev",
+      "Ahyun Kim",
+      "John Heong Lee",
+      "Wookey Lee"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-90",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1084",
+    "title": "TAOSV: Trajectory Reconstruction Assisted Chinese Offline Signature Verification",
+    "authors": [
+      "Shaoxin Ma",
+      "Lizhong Zheng",
+      "Xu Zhao"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-91",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1111",
+    "title": "Removing One Identity, Creating Another: Identity Collision in Face Anonymization",
+    "authors": [
+      "Jinhyeong Park",
+      "Muhammad Shaheryar",
+      "Minsu Shin",
+      "Hyeonseo Yoon",
+      "Seangmin Lee",
+      "Soon Ki Jung"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-92",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1124",
+    "title": "Pose Mutation: Target-Pose-Free Consistent Pose Exploration for Portrait Generation",
+    "authors": [
+      "Masaru Mizuochi",
+      "Takashi Shibuya",
+      "Masato Ishii",
+      "vali lalioti"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-93",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1128",
+    "title": "EchoScene: A Bio-Inspired Sonar Dataset for Depth Prediction",
+    "authors": [
+      "Nazrul Ismail",
+      "Muhammad Amirul Raziq Rosman",
+      "Owais Ahmed Malik",
+      "Wee Hong Ong"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-94",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1159",
+    "title": "Probabilistic Structured Event Modeling for Video Event Recognition under Perceptual Uncertainty",
+    "authors": [
+      "Nhan Thanh Ho",
+      "Anh Dong Nguyen",
+      "Thuan Duc Tran",
+      "Nguyễn Văn Thắng",
+      "Bui Anh Thinh",
+      "Nguyên Bảo Trần",
+      "Long Nhat Ho"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-95",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1175",
+    "title": "MSO-Diff: Tuning-Free Controlled Multi-Subject and Multi-Object Personalization in Text-to-Image Diffusion Models",
+    "authors": [
+      "Muhammad Rifqi Fauzi",
+      "Novanto Yudistira",
+      "Gembong Edhi Setyawan",
+      "Yuta Nakashima"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-96",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1189",
+    "title": "Rethinking Uncertainty Quantification and Entanglement in Image Segmentation",
+    "authors": [
+      "Jakob Lønborg Christensen",
+      "Vedrana Andersen Dahl",
+      "Morten Rieger Hannemose",
+      "Anders Dahl",
+      "Christian F. Baumgartner"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-97",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1219",
+    "title": "UrbanStreetVQA: A Benchmark for Visual Understanding of Urban Street Views",
+    "authors": [
+      "Ziliang Huang",
+      "Kosuke Kurihara",
+      "Kiyoharu Aizawa",
+      "Takayuki Hamamoto"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-98",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1226",
+    "title": "TriggerCraft: A Reproducible Framework for Physical Backdoor Dataset Synthesis",
+    "authors": [
+      "Sze Jue Yang",
+      "Chinh Duc La",
+      "Quang H Nguyen",
+      "Eugene Bagdasarian",
+      "Kok-Seng Wong",
+      "Chee Seng Chan",
+      "Khoa D Doan"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-99",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1242",
+    "title": "Learning Aligned RGB-Event Representations for All-Day Semantic Segmentation",
+    "authors": [
+      "Carl Cao",
+      "JieyunLi"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-100",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1248",
+    "title": "ADIScene: Affordance-Guided Diffusion for Interaction-Feasible 3D Scene Generation",
+    "authors": [
+      "Misong Kim",
+      "JuYeong Hwang",
+      "SeungJeh Chung",
+      "Jaeyoung Seon",
+      "Ri Yu",
+      "HyeongYeop Kang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-101",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1249",
+    "title": "Fine-Grained Generative Hallucination Detection and Correction for Aerial Image Captioning",
+    "authors": [
+      "Debolena Basak",
+      "Somsubhra De",
+      "Maunendra Sankar Desarkar"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-102",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1262",
+    "title": "GTASA: Ground Truth Annotations for Spatiotemporal Analysis, Evaluation and Training of Video Models",
+    "authors": [
+      "Nicolae Cudlenco",
+      "Mihai Masala",
+      "Marius Leordeanu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-103",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1266",
+    "title": "CLIFT: Contrastive LiDAR Instance Features for 3D Pedestrian Tracking",
+    "authors": [
+      "German Devchich",
+      "Timur Akhtyamov",
+      "Denis Fatykhoph",
+      "Gonzalo Ferrer"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-104",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1274",
+    "title": "Multi-Robot Exploration and Target Coverage via Large Language Models",
+    "authors": [
+      "TaoMing Yu",
+      "Lina Zhu",
+      "Chenyang Li",
+      "Qianyao Qiang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-105",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1279",
+    "title": "From Points to Chains: Quality-Aware Temporal Action Localization in Soccer Videos",
+    "authors": [
+      "Kotaro Matsui",
+      "Jinhui Chen"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-106",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1301",
+    "title": "FreqPhys: Synergistic Frequency-Domain Fusion for Remote Physiological Measurement",
+    "authors": [
+      "Pengtao Tao",
+      "Yan Chen",
+      "Yang Hu"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-107",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1311",
+    "title": "DogMotion: Unanchored Sketch-Guided Diffusion for Controllable Dog Motion Generation",
+    "authors": [
+      "Yixuan Yin",
+      "Zonglin Yang",
+      "Wei Liang",
+      "Liyuan Pan"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-108",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1329",
+    "title": "Diagnosing Proposal Bottlenecks in Open-Vocabulary 3D Instance Segmentation",
+    "authors": [
+      "Chih-Yuan Cheng",
+      "Yi-Hsuan Huang",
+      "Bor Jiunn Hwang"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-109",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1340",
+    "title": "Learning Across Layers and Time for Deepfake Detection",
+    "authors": [
+      "Krishna Nohwal",
+      "Pawan Soni",
+      "Vivek Kanhangad"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-110",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1345",
+    "title": "Learning Human Sports Motion Feasibility via Quantile Regression on Tracking Data",
+    "authors": [
+      "Marc Gutiérrez-Pérez",
+      "Antonio Agudo"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-111",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "1367",
+    "title": "Crop2pose:Geometric Transformations for 6-DoF Head Pose Estimation from a Face Crop",
+    "authors": [
+      "Harshita Soni",
+      "Nikhil Tirumala",
+      "Jaswin Kasi"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-112",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "806",
+    "title": "Multi-View Action Spotting of Collisions in Sports",
+    "authors": [
+      "Clément Vermeylen",
+      "Renaud Vandeghen",
+      "Leonardo R. Brandão",
+      "Robert J. Klaassen",
+      "Patricia E. Longmuir",
+      "Marc Van Droogenbroeck",
+      "Anthony Cioppa"
+    ],
+    "session": "Poster session 2",
+    "code": "P2",
+    "presentation": "P2-113",
+    "date": "2026-12-17",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-2"
+  },
+  {
+    "id": "456",
+    "title": "From Global Alignment to Local Grounding: Zero-Shot Chinese Character Recognition with Radical Verification",
+    "authors": [
+      "Yu-Heng Shih",
+      "Bing-Chen Wu",
+      "Tsz-To Wong",
+      "Ting-En Yen",
+      "Hong-Han Shuai",
+      "Bin-Hua Hsieh",
+      "ChienAn Chen",
+      "Yi-Ren Yeh",
+      "Ching-Chun Huang"
+    ],
+    "session": "Recognition, Retrieval & Change Detection",
+    "code": "O7",
+    "presentation": "O7-1",
+    "date": "2026-12-18",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-7",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "491",
+    "title": "Subtoken Vision Transformer for Fine-grained Recognition",
+    "authors": [
+      "Jie Zhu",
+      "Ivy Zhang",
+      "Minchul Kim",
+      "Xiaoming Liu"
+    ],
+    "session": "Recognition, Retrieval & Change Detection",
+    "code": "O7",
+    "presentation": "O7-2",
+    "date": "2026-12-18",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-7",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "640",
+    "title": "A Transferable Variant Signal That Grocery Retrieval Cannot Reach",
+    "authors": [
+      "Emmanuel Maminta",
+      "Rowel Atienza"
+    ],
+    "session": "Recognition, Retrieval & Change Detection",
+    "code": "O7",
+    "presentation": "O7-3",
+    "date": "2026-12-18",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-7",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1040",
+    "title": "Change Detection in Longitudinal Chest X-rays Is Readout-Limited, Not Task-Limited",
+    "authors": [
+      "Seungin Baek",
+      "Gyutae Oh",
+      "Jitae Shin"
+    ],
+    "session": "Recognition, Retrieval & Change Detection",
+    "code": "O7",
+    "presentation": "O7-4",
+    "date": "2026-12-18",
+    "time": "09:15–10:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-7",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "334",
+    "title": "One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation",
+    "authors": [
+      "Sanghyun Jo",
+      "Seo Jin Lee",
+      "Seohyung Hong",
+      "Yoorim Gang",
+      "Hyeongsub Kim",
+      "Hyungseok Seo",
+      "Kyungsu Kim"
+    ],
+    "session": "Segmentation & Medical Imaging",
+    "code": "O8",
+    "presentation": "O8-1",
+    "date": "2026-12-18",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-8",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "446",
+    "title": "Anatomical Prior-Guided Routing for 3D Lung Tumor Segmentation",
+    "authors": [
+      "Uihyeon Maeng",
+      "Jonghun Kim",
+      "Hyunjin Park"
+    ],
+    "session": "Segmentation & Medical Imaging",
+    "code": "O8",
+    "presentation": "O8-2",
+    "date": "2026-12-18",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-8",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1169",
+    "title": "REBASE: Reference-Background Subspace Elimination for Training-Free In-Context Segmentation",
+    "authors": [
+      "Mantha Sai Gopal",
+      "Jaison Saji Chacko",
+      "Harsh Nandwana",
+      "Sandesha Hegde",
+      "Debarshi Banerjee",
+      "Uma Mahesh"
+    ],
+    "session": "Segmentation & Medical Imaging",
+    "code": "O8",
+    "presentation": "O8-3",
+    "date": "2026-12-18",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-8",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1368",
+    "title": "Diagnosing Negative Prompt Collapse under Global Presence Gating in Promptable Concept Segmentation",
+    "authors": [
+      "Saiankit Shankar",
+      "Geethika Choudhary Yadlapalli",
+      "Cherith Reddy Yerabolu",
+      "Prafulla Kalapatapu"
+    ],
+    "session": "Segmentation & Medical Imaging",
+    "code": "O8",
+    "presentation": "O8-4",
+    "date": "2026-12-18",
+    "time": "10:30–11:30",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-8",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "776",
+    "title": "Mean Pooling Is the DC Component: Spatial-Frequency Structure of Frozen Vision Transformer Tokens across Pretraining Objectives",
+    "authors": [
+      "Minhyeok Lee"
+    ],
+    "session": "VLM, Video Understanding & Interpretability",
+    "code": "O9",
+    "presentation": "O9-1",
+    "date": "2026-12-18",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-9",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "906",
+    "title": "FTC: Fourier Transcoder for Monosemantic Sparse Feature Decomposition in Vision Language Models",
+    "authors": [
+      "Kyeongjun Cho",
+      "Juheon Kang",
+      "Hyunseo Shin",
+      "Hongseok Oh",
+      "Wonseok Hwang"
+    ],
+    "session": "VLM, Video Understanding & Interpretability",
+    "code": "O9",
+    "presentation": "O9-2",
+    "date": "2026-12-18",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-9",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1220",
+    "title": "EviGraph: Evidence-Graph Frame Selection for Long-Video Question Answering",
+    "authors": [
+      "Ning Ding",
+      "Keisuke Fujii",
+      "Toru Tamaki"
+    ],
+    "session": "VLM, Video Understanding & Interpretability",
+    "code": "O9",
+    "presentation": "O9-3",
+    "date": "2026-12-18",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-9",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "1395",
+    "title": "Where Does Binding Live? From UNet Cross-Attention Heads to the MM-DiT Text Stream",
+    "authors": [
+      "Sangyeol Baek",
+      "Suan Lee"
+    ],
+    "session": "VLM, Video Understanding & Interpretability",
+    "code": "O9",
+    "presentation": "O9-4",
+    "date": "2026-12-18",
+    "time": "14:15–15:15",
+    "room": "Main Hall, 6F",
+    "type": "Oral",
+    "url": "https://accv2026.org/conference-program/#oral-9",
+    "poster": "Poster session 3 · 15:30–17:30 · Event Hall, 3F"
+  },
+  {
+    "id": "13",
+    "title": "Beyond Red and Green: Flashing Traffic Light Recognition in Autonomous Driving",
+    "authors": [
+      "Shehzad Ali",
+      "Md Tanvir Islam",
+      "Saeed Anwar",
+      "Rafał Scherer",
+      "Sambit Bakshi",
+      "HAYOUNG OH",
+      "Khan Muhammad"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-1",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "29",
+    "title": "CLIC-3D: A Low-Resolution LiDAR-Camera Benchmark for 3D Detection in Campus and Residential Autonomy",
+    "authors": [
+      "Xiao Lin",
+      "Zhenbo Song",
+      "Han Sun",
+      "Jianfeng Lu"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-2",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "35",
+    "title": "Learned Warp-Equivariant Canonicalization for Multi-Modal Image Matching and Registration",
+    "authors": [
+      "Anton Frolov",
+      "Volker Rodehorst"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-3",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "43",
+    "title": "TRAILNet: Frequency-Aware Transformer for Residual Artifact Identification in Generative Object Removal",
+    "authors": [
+      "Vishwajeet Shukla",
+      "Ajay Bedi"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-4",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "50",
+    "title": "PG-ST-VMamba: Prior-Guided Spatio-Temporal VMamba for Blind Video Deflickering",
+    "authors": [
+      "Zekun Hu",
+      "Yingyuan Xiao",
+      "Qingbo Hao",
+      "Jin Yang",
+      "WenguangZheng"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-5",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "51",
+    "title": "SFXGraph: Causal-Compositional Graph Learning for Stylized Sound Effects in Webtoons",
+    "authors": [
+      "Sakang Hong",
+      "Haeyun Lee",
+      "Gunha Hong",
+      "Jinyoung Jung",
+      "Sanga Ahn",
+      "Kyungsu Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-6",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "77",
+    "title": "RefCal-Gate: Confidence-Free Reference Calibration for Edge-Cloud Industrial VLM Inspection",
+    "authors": [
+      "Chenyu Zhou",
+      "Qiliang Jiang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-7",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "84",
+    "title": "The Role of Initialization in 3D Gaussian Splatting",
+    "authors": [
+      "Ivan Desiatov",
+      "Torsten Sattler"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-8",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "88",
+    "title": "Modality-Observable Factorized Text Alignment for RGB-Skeleton Open-Vocabulary Action Recognition",
+    "authors": [
+      "Sanghyeon Lee",
+      "Jong Taek Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-9",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "92",
+    "title": "VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges",
+    "authors": [
+      "Sungjae Choi",
+      "Hanna Bae",
+      "Sunghyun Baek",
+      "Junmo Kim"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-10",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "132",
+    "title": "OTT3R: Multi-View 3D Reconstruction and Fast Dataset Generation at 1% Compute",
+    "authors": [
+      "Brandon Leblanc",
+      "Charalambos Poullis"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-11",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "144",
+    "title": "BOCCHI: A More Realistic and Challenging Benchmark for Local Motion Blur Detection with MSDCT-UNet",
+    "authors": [
+      "Kuan-Lin Chen",
+      "Yuan-Kang Lee",
+      "Cheng-Yuan Chiang",
+      "Jian-Jiun Ding"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-12",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "159",
+    "title": "Credibility-Guided Dual-Level Learning for Incomplete Multi-View Classification",
+    "authors": [
+      "Wenxin Zhang",
+      "Qingbei Guo",
+      "Tianhong Zhang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-13",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "196",
+    "title": "Orthogonal-DIVERSE: Diversity-Promoting Rashomon Set Exploration via Orthogonal FiLM Modulations",
+    "authors": [
+      "Takuto Sawamura",
+      "Ryoichi Koga",
+      "Ryusuke Nakaoka",
+      "Tatsuya Yokota",
+      "Hidekata Hontani"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-14",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "197",
+    "title": "RIR-Conditioned FiLM Modulation for Panoramic Depth Estimation",
+    "authors": [
+      "Mihyun Kim",
+      "Hyemin Ahn"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-15",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "200",
+    "title": "Beyond RGB: Cross-Domain Visual Enhancement via Differentiable Irradiance Modeling",
+    "authors": [
+      "Ruiqi Mao",
+      "tiefeng li"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-16",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "219",
+    "title": "EndoPrior-GS: Dynamic Endoscopic Reconstruction with a Joint Texture Prior",
+    "authors": [
+      "Jiaqi Huang",
+      "Shidong Wang",
+      "Tong Xin",
+      "Kabita Adhikari"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-17",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "228",
+    "title": "ExpVG: Investigating the Design Space of Visual Grounding in Multimodal Large Language Model",
+    "authors": [
+      "Weitai Kang",
+      "Weiming Zhuang",
+      "Zhizhong Li",
+      "Yan Yan",
+      "Lingjuan Lyu"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-18",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "246",
+    "title": "Image-Space Rule Discovery",
+    "authors": [
+      "Misora Sugiyama",
+      "Toya Oyama",
+      "Hirokatsu Kataoka"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-19",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "258",
+    "title": "AnolisVLA: Lightweight Vision-Language-Action Model with Deep State Space Models for Mobile Manipulation",
+    "authors": [
+      "Yusuke Takagi",
+      "Motonari Kambara",
+      "Daichi Yashima",
+      "Koki Seno",
+      "Kento Tokura",
+      "Komei Sugiura"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-20",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "272",
+    "title": "LHM-Humanoid: Long-Horizon Human Motion Control for Continuous Object Transport in Cluttered Scenes",
+    "authors": [
+      "Haozhuo Zhang",
+      "Jingkai SUN",
+      "Michele Caprio",
+      "Angelo Cangelosi",
+      "Jian Tang",
+      "Shanghang Zhang",
+      "Qiang Zhang",
+      "Wei Pan"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-21",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "322",
+    "title": "Event-based Scene Synthesis via Inter-Frame Residual Alignment",
+    "authors": [
+      "Jiyun Kong",
+      "Jun-Hyuk Kim",
+      "Jong-Seok Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-22",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "332",
+    "title": "DuoMamba: A Vision Backbone with Duo Scan and Resolution-Aware Mixer Scheduling",
+    "authors": [
+      "Gwangsoo Kim",
+      "Seungkyu Oh",
+      "Dohhoon Kim",
+      "Nirmal Adhikari",
+      "Bimal Thapa Magar",
+      "Suan Lee",
+      "Wookey Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-23",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "338",
+    "title": "MDIL-Net: Multi-Domain Inconsistency Localization for AI-Inpainted Image Regions",
+    "authors": [
+      "Hailin Zhong",
+      "Shengxin Zhu"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-24",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "346",
+    "title": "SEA-CLIP-Tiny: Efficient Multilingual Text-Vision Embedding for Southeast Asian Languages",
+    "authors": [
+      "Puja Ahmad Habibi",
+      "Faiz Assabil Firdaus",
+      "Ashvanth.S",
+      "Ekapol Chuangsuwanich",
+      "Pume Tuchinda",
+      "Peerat Limkonchotiwat"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-25",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "351",
+    "title": "Geometric SimCity-LM: Designing Urban Layouts in Harmony with Microclimate",
+    "authors": [
+      "Jaeyeon Kim",
+      "Po-Yen Lai",
+      "Jian Cheng Wong",
+      "Chin Chun Ooi",
+      "Yew-Soon Ong",
+      "Ivor Tsang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-26",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "355",
+    "title": "GRIP: Gaussian Rendering as a Cross-Modal Bridge for Image-to-Point Cloud Registration",
+    "authors": [
+      "Karim SLIMANI",
+      "Catherine Achard",
+      "Eric Marchand",
+      "Brahim TAMADAZTE"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-27",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "361",
+    "title": "Progressive Permutation Alignment with Temperature-Controlled Spectral Sharpening",
+    "authors": [
+      "Yuta Horioka",
+      "Naoya Chiba",
+      "Yuki Uranishi"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-28",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "366",
+    "title": "FreeCOD: Finding Camouflaged Objects without Task-Specific Learning",
+    "authors": [
+      "Minghao Sun",
+      "Qing Zhang",
+      "Zeming Liu",
+      "Xiaowei Chen"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-29",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "423",
+    "title": "Noise-Free One-Step LoRA for Task-Driven Image Restoration with Diffusion Priors",
+    "authors": [
+      "Jaeha Kim",
+      "Kyoung Mu Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-30",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "424",
+    "title": "Not Just a Subject: Capturing Adaptive Scene-Specific Variance for Visual Storytelling",
+    "authors": [
+      "SeungJu Cha",
+      "Ye-Chan Kim",
+      "Kwanyoung Lee",
+      "Dong-Jin Kim"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-31",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "437",
+    "title": "SARFusion: Scene-Aware Routing Fusion for Robust Camera-LiDAR 3D Object Detection",
+    "authors": [
+      "Yuting Zhao",
+      "Ziyi Zheng",
+      "Shuxiao Li"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-32",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "439",
+    "title": "Neural Collapse-Guided Plasticity Regularization for Prompt-based Few-Shot Class-Incremental Learning",
+    "authors": [
+      "Geonwoo Im",
+      "Sang Min Yoon"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-33",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "441",
+    "title": "Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts",
+    "authors": [
+      "Junyeong Jang",
+      "Seongwon Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-34",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "449",
+    "title": "LCM-KD: Teacher-Compatible Channel Merging for Recoverability-Oriented Compression and Distillation",
+    "authors": [
+      "EunjoungYoo",
+      "Eunseo Kim",
+      "Jaehyeong Sim"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-35",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "458",
+    "title": "The Gate Always Closes: On Injecting Auxiliary Signals into Frozen Vision-Language Models",
+    "authors": [
+      "Moshiur Farazi",
+      "Sameera Ramasinghe",
+      "Bekir Sait Ciftler",
+      "Mahbub Ahmed Turza",
+      "Shafin Rahman"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-36",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "466",
+    "title": "SAGA: Spatio-Temporal Graph Cut Using Adaptive Spectral Analysis for Unsupervised Temporal Action Localization",
+    "authors": [
+      "Vipul Baghel",
+      "Ravi Hegde"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-37",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "477",
+    "title": "CASSP: Channel Attention with Spatial Structure Preservation through QKV Decomposition",
+    "authors": [
+      "Guilherme Dias Nunes de Abreu",
+      "Nina S. T. Hirata"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-38",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "481",
+    "title": "Rethinking Skip Connections for Medical Image Segmentation under Domain Shift and Corruptions",
+    "authors": [
+      "Ju-Hyeon Nam",
+      "Dong Hyun Moon",
+      "Sang-Chul Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-39",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "493",
+    "title": "Learning Semantic Inpainting for Animatable Gaussian Head Avatars",
+    "authors": [
+      "Pilseo Park",
+      "Fizza Rubab",
+      "Yiying Tong"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-40",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "547",
+    "title": "ImCorr: Sub-pixel Semantic Correspondence via Implicit Feature Decoding",
+    "authors": [
+      "Yusung Choi"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-41",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "554",
+    "title": "MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences",
+    "authors": [
+      "Alessandro Verdiesen",
+      "H Peter Hofstee",
+      "Zaid Al-Ars"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-42",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "563",
+    "title": "RT-NeLF: A Framework for Real-Time Light Field Video Streaming using Codec-Friendly Neural Representations",
+    "authors": [
+      "Seojun Yang",
+      "Hyunmin Jung"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-43",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "570",
+    "title": "FBard: Feature-Level Background Recalibration for Unsupervised Anomaly Detection in Unconstrained Environments",
+    "authors": [
+      "Aoyang Hu",
+      "Kun Yu",
+      "Jie Ma"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-44",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "574",
+    "title": "ILLRAW: Illumination-Aware RAW Object Detection",
+    "authors": [
+      "Xinzhe Wang",
+      "Xiao Liang",
+      "xiaoli zhang",
+      "Kang Ma"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-45",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "577",
+    "title": "DCR-TSF: Dual-Level Compositional Reasoning with Triadic Spherical Fusion for Training-Free Zero-Shot Composed Image Retrieval",
+    "authors": [
+      "Gwang-Ho Na",
+      "Ho-Joong Kim",
+      "Seong-Whan Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-46",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "611",
+    "title": "SF-VO: Self-Supervised Few-Shot Adaptation for Visual Odometry",
+    "authors": [
+      "Junhee Lee",
+      "Inha Lee",
+      "Jean Oh",
+      "Ukcheol Shin",
+      "Kyungdon Joo"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-47",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "616",
+    "title": "AULD: Adaptive Continuous Dual-Weighting for Uncertainty Calibration in Medical Image Segmentation",
+    "authors": [
+      "Kun Cheng",
+      "Yukun Zhang",
+      "Tonggang Zhao",
+      "William Henry Nailon",
+      "Yifan Liu"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-48",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "624",
+    "title": "Rethinking Streaming-Perception Evaluation on Heterogeneous Edge Platforms",
+    "authors": [
+      "Misun Yu",
+      "Jemin Lee",
+      "Jinyoung Moon"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-49",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "629",
+    "title": "TIRAD: Text-guided Image Residual Learning for Generalist Anomaly Detection",
+    "authors": [
+      "Seongsu Lee",
+      "Seunghyun Oh",
+      "Seungjae Moon",
+      "Youngmin Ro"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-50",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "634",
+    "title": "BiDiC: Selective Binarization for Efficient Convolutional Diffusion Models via Direction-Aware Decomposition",
+    "authors": [
+      "Chang Yin",
+      "Yikai Wang",
+      "Qin Li",
+      "xiaoxiong xi"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-51",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "673",
+    "title": "DGFlow: Plug-and-Play Depth and Camera Geometry Modules for Unsupervised Optical Flow Estimation",
+    "authors": [
+      "Subin Lee",
+      "AJeong Kim",
+      "Jinsun Park"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-52",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "686",
+    "title": "MTV: Revisiting Multi-Task Visual Representation Learning",
+    "authors": [
+      "Shangzhe Di",
+      "Zhonghua Zhai",
+      "Weidi Xie"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-53",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "742",
+    "title": "HAAC-Mamba: Multi-Axis State Space Modeling with Hierarchical Codebooks for Aortic Segmentation",
+    "authors": [
+      "Jongbin Chae",
+      "Dong-Gyu Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-54",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "751",
+    "title": "OpenSplatGraph: From Dense Semantic Maps to Structured Scene Graphs for Open-Vocabulary Robot Perception",
+    "authors": [
+      "Binh Long Nguyen",
+      "Kien Nguyen",
+      "Clinton Fookes",
+      "Peyman Moghadam"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-55",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "763",
+    "title": "Task-Aware Active Learning for Cross Modality Image Matching",
+    "authors": [
+      "Srivatsa Kadaba Abhiram",
+      "Bihan Wen",
+      "Xun Xu",
+      "Xulei Yang",
+      "Lile Cai"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-56",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "764",
+    "title": "CCTR-VLN: Candidate-Conditioned Temporal Reasoning for Vision-Language Navigation in Continuous Environments",
+    "authors": [
+      "Kai-Ming Han",
+      "Fu-Zhao Ou",
+      "Yuan-Gen Wang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-57",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "777",
+    "title": "GARF-IR: Guided Adaptive Residual-Frequency Calibration for All-in-One Image Restoration",
+    "authors": [
+      "Muhammad Ali Iqbal",
+      "Yeo Chan Yoon",
+      "Gyeongmin Kim",
+      "In-Chul Han",
+      "SOO KYUN KIM"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-58",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "794",
+    "title": "Do Not Merge the Registers: Register-Aware Reduction for Extreme Token Compression in Vision Encoders with Registers",
+    "authors": [
+      "ChoHyunJun",
+      "JooHyoung Cha",
+      "Yongin Kwon"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-59",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "810",
+    "title": "Structure-Aware Functional Tensor Decomposition for Real-Time Semantic Segmentation",
+    "authors": [
+      "Zhang Lei",
+      "Li He",
+      "Hui Chen",
+      "Xingyu Yuan"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-61",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "815",
+    "title": "DA-CoLoR: Scalable Text-Guided Long-Video Colorization with Dual Attention and Video Diffusion",
+    "authors": [
+      "Rintaro Kimura",
+      "Keiji Yanai"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-62",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "821",
+    "title": "IA-Era: Image-Aligned Concept Erasure",
+    "authors": [
+      "Qingchen Tang",
+      "Flora D. Salim",
+      "Sanjay Kumar Jha",
+      "Catarina Moreira",
+      "Yang Song"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-63",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "839",
+    "title": "CALIMAP: Plug-and-Play Query Adaptation for Robust Vectorized HD Map Construction",
+    "authors": [
+      "Juyoung Kim",
+      "Ji-Hong Park",
+      "Sang-Min Choi",
+      "Gun-Woo Kim"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-64",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "842",
+    "title": "HLCU: Heterogeneity-Guided Local Consensus Gaussian Splatting for Underwater Reconstruction and Rendering",
+    "authors": [
+      "Jiacheng Li",
+      "Ximan Zhao",
+      "Xuanhe Chu",
+      "Miaoxin Lu",
+      "Siyuan Liu"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-65",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "846",
+    "title": "SALT: Safe Anchored Low-Rank Adaptation at Test Time for Spectral Compressive Imaging",
+    "authors": [
+      "Zhaolu Chen",
+      "Xian-Hua Han"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-66",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "848",
+    "title": "SatCoRe: Satellite-guided Complementary Reliability Propagation for 3D Semantic Scene Completion",
+    "authors": [
+      "Gayeon Kim",
+      "Hyunseop Kim",
+      "Hanul Kim",
+      "Yeong Jun Koh"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-67",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "860",
+    "title": "Grounded Concepts Meet SAM3 for Training-Free Logical Anomaly Detection",
+    "authors": [
+      "Haidong Gao",
+      "Yangyang Zuo",
+      "Yutong Lin",
+      "Xu Tan"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-68",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "863",
+    "title": "DART: A Degradation-Aware Recurrent Transformer for Archival Film Restoration",
+    "authors": [
+      "Mikołaj Jastrzębski",
+      "Wojciech Maciej Kozłowski",
+      "Kamil Adamczewski"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-69",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "876",
+    "title": "DGS: Robust and Diverse Watermarks for Diffusion Models",
+    "authors": [
+      "Yuxuan Li",
+      "Hao Tang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-70",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "879",
+    "title": "Meta-Learned Adaptive Optimization for Robust Human Mesh Recovery with Uncertainty-Aware Parameter Updates",
+    "authors": [
+      "Shaurjya Mandal",
+      "Nutan Sharma",
+      "John Galeotti"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-71",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "884",
+    "title": "Distilling Physiological Priors: A Teacher-Student Framework for Remote Photoplethysmography",
+    "authors": [
+      "Xiaoyu Wang",
+      "Yan Chen",
+      "Yang Hu"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-72",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "891",
+    "title": "ImIR: Image-Instruction Tuning for All-in-One Image Restoration",
+    "authors": [
+      "Süleyman Aslan",
+      "Görkay Aydemir",
+      "Mısra Yavuz",
+      "Yunus Bilge Kurt",
+      "Nasrin Rahimi",
+      "Ahmet Rasim Emirdagi",
+      "Burak Can Biner",
+      "MUSTAFA AKIN YILMAZ"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-73",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "893",
+    "title": "CleanEdit: Decoupling Editing and Preservation in Rectified Flow via Clean Estimates",
+    "authors": [
+      "Zijian Wu",
+      "Jinjia Zhou"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-74",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "900",
+    "title": "Direction-Aware Spectral Artifact Modeling for Generalizable AI-Generated Image Detection",
+    "authors": [
+      "Bingyan Wu",
+      "Weiming Chen",
+      "Youming Li",
+      "Zhiwei Hu",
+      "Zhihan Zhu",
+      "Zhihai He"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-75",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "926",
+    "title": "When, Where, and Why: Hierarchical Causal Explainability for Video Face Understanding with MLLMs",
+    "authors": [
+      "Anubhav Kataria",
+      "Shreya Ghosh",
+      "Jingwen Ye",
+      "Abhinav Dhall"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-76",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "928",
+    "title": "More with Less: a Large Scale Remote Sensing VLM with a Simple Recipe",
+    "authors": [
+      "Stefan Maria Ailuro",
+      "Mario Markov",
+      "Mohammad Mahdi",
+      "Luc Van Gool",
+      "Danda Pani Paudel"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-77",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "950",
+    "title": "Feature Suppression for Black-Box Vanishing Adversarial Attack in Object Detection",
+    "authors": [
+      "Alexis Winter",
+      "Romaric Audigier",
+      "Angelique Loesch",
+      "Bertrand Luvison"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-78",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "951",
+    "title": "Physics-Guided Flow-Map Matching for Precipitation Nowcasting",
+    "authors": [
+      "Shunya Nagashima",
+      "Takumi Bannai",
+      "Makoto Misaizu",
+      "Keisuke Maeda",
+      "Takahiro Ogawa",
+      "Miki Haseyama"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-79",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "961",
+    "title": "Stabilizing and Aligning Self-Supervised Knowledge for Medical Image Classification",
+    "authors": [
+      "Soyoun Bang",
+      "Jeongwoo Ju",
+      "Sanjar Karshiev",
+      "Jiuk Hong",
+      "Eungjoo Lee",
+      "Heechul Jung"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-80",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "968",
+    "title": "Respiration-Aware 3D Reconstruction for Thoracoscopic Surgery",
+    "authors": [
+      "Zuxin Fan",
+      "Shunyi Zhao",
+      "Jiayi Geng",
+      "Xiuyuan Chen",
+      "Lecheng Ruan",
+      "Qining Wang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-81",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "975",
+    "title": "LAS-CLIP: A Lightweight Adapter Steering Approach for CLIP’s Visual Encoder",
+    "authors": [
+      "Anh-Khoa Dinh-Duc",
+      "Duc-Tai Dinh",
+      "Tam V. Nguyen",
+      "Minh-Triet Tran"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-82",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "986",
+    "title": "S2D-Match: A Dataset and Sparse-to-Dense Framework with Dual-Kernel RKHS-Based Interpolation for UAV Visible–Infrared Matching",
+    "authors": [
+      "zixuan xiao",
+      "Ruigang Fu",
+      "Songyu",
+      "Zhao Zhang",
+      "Jiajun Xiang",
+      "Ping Zhong"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-83",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "988",
+    "title": "vSV-ViT: Variable-size SuperVertex Vision Transformer for Cortical Surface Learning in Alzheimer’s Disease",
+    "authors": [
+      "Geonwoo Baek",
+      "Ikbeom Jang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-84",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "990",
+    "title": "VFM-Guided Multi-Dataset Multi-Task Label Completion for Road-Scene Understanding",
+    "authors": [
+      "Kai-Jun Liang",
+      "Chien-Yao Wang",
+      "Yi-Ting Huang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-85",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "995",
+    "title": "DVIM: Dynamic Viewport Interaction Modeling for Omnidirectional Image Quality Assessment",
+    "authors": [
+      "Bo Hu",
+      "Qiqi Zheng"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-86",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "999",
+    "title": "Tracking and Inferring Behavior of Marmosets from Videos",
+    "authors": [
+      "Makkawan Burana-amnuay",
+      "Titipat Achakulvisut",
+      "Lalitta Suriya-Arunroj",
+      "Prarinya Siritanawan",
+      "Konlakorn Wongpatikaseree"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-87",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1006",
+    "title": "EnVid: Posterior-Aware Energy Scoring for Autoregressive Image-to-Video Generation",
+    "authors": [
+      "SeokHo You",
+      "HyunJin Kim"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-88",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1014",
+    "title": "When Does Post-Hoc Prototype Refinement Help? : Adaptive Boundary Refinement as a Controlled Study for Few-Shot Learning",
+    "authors": [
+      "Garthigan Kumarasamy",
+      "Uthayasanker Thayasivam",
+      "Damminda Alahakoon"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-89",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1015",
+    "title": "Where Did Monocular 3D Detection Improve? A Twelve-Detector Anatomy of Progress",
+    "authors": [
+      "SangJin Jung",
+      "YongHwan Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-90",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1016",
+    "title": "SURE: Scalable Uncertainty Estimation for Pretrained Multimodal Models with Missing Modalities",
+    "authors": [
+      "Duy A. Nguyen",
+      "Do Huu Quan",
+      "Khoa D Doan",
+      "Minh N. Do"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-91",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1024",
+    "title": "PathoS2VD: From 2D Histopathology to Pseudo Z-Stack Representations",
+    "authors": [
+      "Jiamu Wang",
+      "Keunho Byeon",
+      "Ji-Uk Kim",
+      "Jin Tae Kwak",
+      "Heounjeong Go"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-92",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1041",
+    "title": "Virtual Point Removal for 3D Point Clouds with Arbitrarily Shaped Reflective Surfaces",
+    "authors": [
+      "DaeHyeon Jeon",
+      "Jae-Young Sim"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-93",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1049",
+    "title": "Same Person, Different Perception: Adversarial Identity Substitution against LVLM-Based Out-of-Context Detection",
+    "authors": [
+      "Zhi-Tang Lin",
+      "Sih-Cin Huang",
+      "Ming-Hung Wang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-94",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1075",
+    "title": "Cold Hands, Warm Start: When Sign-Specific Pretraining Pays for Continuous Sign Language Recognition",
+    "authors": [
+      "Chingiz Tursunbaev",
+      "Nirmal Adhikari",
+      "Dohhoon Kim",
+      "Abdullokh Asatullaev",
+      "Rustamov Giyosbek",
+      "Ahyun Kim",
+      "John Heong Lee",
+      "Wookey Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-95",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1115",
+    "title": "MTSU: Multi-scale Timestep-aware Sparse Unlearning for Fine-grained Diffusion Concept Erasure",
+    "authors": [
+      "Yixin Lou",
+      "Xinwen Cheng",
+      "Xiaolin Huang"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-96",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1126",
+    "title": "Diagnosing and Correcting Skin-Tone Color Casts in Ultra-Lightweight Photo Retouching Networks",
+    "authors": [
+      "Choulhyouc Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-97",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1130",
+    "title": "Factorized Temporal–Spatial–Modal Alignment for Cross-Sensor Spatiotemporal Image Fusion",
+    "authors": [
+      "Jiyuan Qiu",
+      "Xin Xu",
+      "Xiaowei Tong",
+      "Rasmus Fensholt",
+      "Martin Brandt"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-98",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1151",
+    "title": "Unlearnable Faces: Privacy Protection Surviving Extraction Pipeline",
+    "authors": [
+      "Byunghoon Oh",
+      "Sunghwan Park",
+      "Jaewoo Lee"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-99",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1164",
+    "title": "FineBP: Fine-Grained Pixel-Level Attribution for Vision Transformers through Surrogate Representation Transformation",
+    "authors": [
+      "Aditi Wekhande",
+      "Shilpy Kaur",
+      "Aruna Tiwari"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-100",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1178",
+    "title": "On the Uncertainty of Night-Time Traffic Object Detection: Annotation or Enhancement, What Matters More?",
+    "authors": [
+      "Fatemeh Siar",
+      "Francisco C. Pereira"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-101",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1179",
+    "title": "Disagreement-Guided Pseudo-Label Selection for Annotation-Free Camouflaged Object Detection",
+    "authors": [
+      "Suhang Li",
+      "Osamu Yoshie",
+      "Yuya Ieiri"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-102",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1185",
+    "title": "Adversarial Diffusion Distillation via Characteristic Function Matching",
+    "authors": [
+      "Jinyoung Choi",
+      "Chunsan Hong",
+      "Do Young Eun",
+      "Bohyung Han"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-103",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1201",
+    "title": "SPACE-CLIPv2: Decoding Local Geometry from Frozen CLIP for Monocular Depth Estimation",
+    "authors": [
+      "Hyun Song",
+      "Taewan Cho",
+      "Kangmin Kim",
+      "Andrew Jaeyong Choi"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-104",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1264",
+    "title": "On Adversarial Vulnerability of Vision-Language Models through the Lens of Intermediate Spectral Subspaces",
+    "authors": [
+      "Chethan Krishnamurthy Ramanaik",
+      "Tobias Callies",
+      "Michael Hecht",
+      "Eirini Ntoutsi"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-105",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1268",
+    "title": "SFDA-Net: Spatial-Frequency Feature Learning and Dynamic Affine Correlation for Generalizable Stereo Matching",
+    "authors": [
+      "Fuyuan Tan",
+      "Taiping Xiong",
+      "Yue Feng"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-106",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1285",
+    "title": "TEPNet for Tri-stage Evidence Preservation in Insulator Defect Detection",
+    "authors": [
+      "MohanZeng",
+      "Pan Ruihan",
+      "ShiWeilin"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-107",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1306",
+    "title": "Hand–Object Contact Transition Detection in Egocentric Video",
+    "authors": [
+      "Huy Anh Nguyen",
+      "Chang Dong",
+      "Feras Dayoub",
+      "Minh Hoai"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-108",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1308",
+    "title": "A Parameter-Efficient Conditional Path Model for Human Trajectory Prediction under Set Geometry",
+    "authors": [
+      "Haeyun Seo"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-109",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1310",
+    "title": "Learning Features, Not Layouts: Feature-Axis Attention as a Transfer Prior for Medical Imaging",
+    "authors": [
+      "Aon Safdar",
+      "Mohamed Saadeldin"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-110",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1325",
+    "title": "Do VLMs Really Look at the Road? A Diagnostic Evaluation for Autonomous Driving",
+    "authors": [
+      "Shankar Gangisetty",
+      "Muskan Singh",
+      "C.V. Jawahar"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-111",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  },
+  {
+    "id": "1391",
+    "title": "MuViSeg: Multi-View Segment Correspondences from Dense Geometry Priors",
+    "authors": [
+      "Denis Fatykhoph",
+      "Timur Akhtyamov",
+      "Konstantin Pakulev",
+      "German Devchich",
+      "Gonzalo Ferrer"
+    ],
+    "session": "Poster session 3",
+    "code": "P3",
+    "presentation": "P3-112",
+    "date": "2026-12-18",
+    "time": "15:30–17:30",
+    "room": "Event Hall, 3F",
+    "type": "Poster",
+    "url": "https://accv2026.org/conference-program/#poster-3"
+  }
+]
